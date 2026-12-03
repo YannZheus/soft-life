@@ -192,6 +192,12 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.btn::after{animation:none}.rv{opacity:1;transform:none}}
 @media (min-width:860px){.hero h1{font-size:54px}.hd h2{font-size:38px}}
+.nv{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 14px;margin:0 -18px;scrollbar-width:none}
+.nv::-webkit-scrollbar{display:none}
+.nv a{flex:none;width:78%;max-width:340px;scroll-snap-align:center;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px -22px #3a1f24;display:block}
+.nv img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.nvh{text-align:center;font-size:13px;color:var(--gold);margin-top:2px}
+@media (min-width:860px){.nv a{width:300px}}
 </style>
 </head>
 <body>
@@ -206,7 +212,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   <div class="wrap">
     <a href="#colecao" class="ic" aria-label="ver a coleção"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
     <a href="#" aria-label="Soft Life, início"><img class="logo" src="img/softlife-horizontal-rose.svg" alt="Soft Life"></a>
-    <nav><a href="#colecao">coleção</a><a href="#demo">por dentro</a><a href="#estilos">estilos</a><a href="#duvidas">dúvidas</a></nav>
+    <nav><a href="#novidades">novidades</a><a href="#colecao">coleção</a><a href="#demo">por dentro</a><a href="#estilos">estilos</a><a href="#duvidas">dúvidas</a></nav>
     <a href="#colecao" class="ic" aria-label="sacola" data-t="topo sacola"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
   </div>
 </header>
@@ -217,7 +223,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
     <span class="kick" style="color:#fff">nova coleção 2027</span>
     <h1>o seu ano, <span class="sc">com leveza</span></h1>
     <p>planners digitais bonitos, completos e cheios de hiperlinks para organizar a rotina, as metas, a beleza e o autocuidado.</p>
-    <a class="btn lt" href="#planner" data-t="hero ver planner">conhecer o planner 2027</a>
+    <a class="btn lt" href="#novidades" data-t="hero ver novidades">ver tudo que tem dentro</a>
   </div></div>
 </div>
 
@@ -239,12 +245,30 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   </div>
 </section>
 
+<section id="novidades" style="padding-top:10px;padding-bottom:10px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">novo na versão 2027</span><h2>muito além de <span class="sc">planilha</span></h2><p>beauty book, dica do dia, signo em cada página, autocuidado, habit tracker e 4 capas.</p></div>
+    <div class="nv">
+      <a href="#planner" data-t="novidade 1-tudo"><img src="img/nv-1-tudo.webp" alt="tudo que tem dentro do planner 2027" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 2-beauty"><img src="img/nv-2-beauty.webp" alt="beauty book com guia de make" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 3-signo"><img src="img/nv-3-signo.webp" alt="signo do dia em cada página" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 4-dicas"><img src="img/nv-4-dicas.webp" alt="dica do dia de filme, série e make" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 5-autocuidado"><img src="img/nv-5-autocuidado.webp" alt="autocuidado e spa em casa" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 6-habitos"><img src="img/nv-6-habitos.webp" alt="habit tracker, humor, água e sono" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 7-capas"><img src="img/nv-7-capas.webp" alt="4 opções de capa" loading="lazy"></a>
+      <a href="#biblioteca" data-t="novidade 8-biblioteca"><img src="img/nv-8-biblioteca.webp" alt="Biblioteca completa por R$ 97" loading="lazy"></a>
+    </div>
+    <p class="nvh">arraste para o lado ⟶</p>
+  </div>
+</section>
+
 <section id="planner" style="padding-top:20px">
   <div class="wrap feat rv">
     <div class="gal" data-gal>
       <span class="badge g">lançamento</span>
       <div class="sl">
-        <img src="img/m-tablet-cama.webp" alt="planner no tablet">
+        <img src="img/nv-1-tudo.webp" alt="tudo que tem dentro do planner">
+        <img src="img/m-tablet-cama.webp" alt="planner no tablet" loading="lazy">
         <img src="img/pg-janeiro.webp" alt="página do mês" loading="lazy">
         <img src="img/m-mesa.webp" alt="planner no tablet e no celular" loading="lazy">
         <img src="img/pg-dia.webp" alt="página do dia com dica do dia" loading="lazy">
@@ -281,7 +305,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   <div class="wrap feat rv">
     <div class="gal" data-gal>
       <span class="badge g">53% off</span>
-      <div class="sl"><img src="img/p-biblioteca.webp" alt="toda a coleção Soft Life 2027" loading="lazy"></div>
+      <div class="sl"><img src="img/p-biblioteca.webp" alt="toda a coleção Soft Life 2027" loading="lazy"><img src="img/nv-8-biblioteca.webp" alt="Biblioteca completa por R$ 97" loading="lazy"></div>
       <div class="dots"></div>
     </div>
     <div class="info">
@@ -416,7 +440,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 (function(){
   var P={
     planner:{n:'Soft Life Planner 2027',k:'o mais completo',b:'lançamento',p:47,de:67,ck:'https://pay.cakto.com.br/x4n7287_1408248',
-      img:['p-planner','pg-capas','pg-indice','pg-dia','pg-beleza','pg-looks','pg-filmes','pg-tracker','pg-humor','pg-glow','m-aberto-mesa'],
+      img:['p-planner','nv-1-tudo','nv-2-beauty','nv-3-signo','nv-4-dicas','nv-5-autocuidado','nv-6-habitos','nv-7-capas','pg-dia','pg-beleza','pg-filmes','m-aberto-mesa'],
       d:'o planner digital para tablet que organiza o seu ano inteiro: do calendário anual até a página de cada dia, com hiperlinks em tudo para você navegar com um toque.',
       l:['1.306 páginas datadas de janeiro a dezembro de 2027, com 4 opções de capa','6 estilos: romântica, clean girl, wellness, sonhadora, ceo e aconchego','365 páginas diárias com dica do dia (filme, série, make, skincare, autocuidado)','beauty book: subtom, pele, olhos, boca, contorno, 6 makes prontas, skincare, cabelo, unhas e glow up de 30 dias','clube das garotas: filmes e séries por clima, doramas, livros, ideias de date e de fim de semana','metas SMART, plano de ação, foco do mês, manifestação, vision board e 27 para 2027','habit tracker, hábitos em roda, água e sono, humor e sono do ano','autocuidado, rotina, spa em casa, kit dia ruim, saúde, ciclo, treinos, receitas, estudos e viagens','planner 2026 de presente e versão para imprimir']},
     biblioteca:{n:'Biblioteca Digital Soft Life 2027',k:'leve tudo com 53% off',b:'tudo',p:97,de:207.8,ck:'https://pay.cakto.com.br/bqxdk96_1408569',img:['p-biblioteca','p-planner','p-study','p-medicina','p-direito','p-psicologia','p-creator','p-financeiro','p-stickers'],
