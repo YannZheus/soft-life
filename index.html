@@ -198,6 +198,21 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 .nv img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 .nvh{text-align:center;font-size:13px;color:var(--gold);margin-top:2px}
 @media (min-width:860px){.nv a{width:300px}}
+.stchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:640px;margin:0 auto}
+.stc{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 15px;font:500 14px Poppins,sans-serif;color:var(--ink);cursor:pointer;transition:.2s}
+.stc i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
+.stc.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stmood{text-align:center;font-size:14px;color:var(--gold);margin:12px 0 14px;letter-spacing:.04em}
+.stview{display:flex;justify-content:center}
+.stfr{width:min(100%,430px);background:#1d1a1b;padding:12px;border-radius:28px;box-shadow:0 30px 50px -24px #3a1f24}
+.stfr img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;transition:opacity .25s}
+.stthumbs{display:flex;gap:10px;overflow-x:auto;justify-content:center;padding:16px 2px 4px;scrollbar-width:none}
+.stthumbs::-webkit-scrollbar{display:none}
+.stt{flex:none;width:76px;border:0;background:none;padding:0;cursor:pointer;font:500 11px Poppins,sans-serif;color:var(--ink);text-align:center}
+.stt img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;border:2px solid transparent;opacity:.75}
+.stt.on img{border-color:var(--ink);opacity:1}
+.stt span{display:block;margin-top:4px;line-height:1.2}
+@media (max-width:560px){.stthumbs{justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -247,11 +262,12 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 
 <section id="novidades" style="padding-top:10px;padding-bottom:10px">
   <div class="wrap rv">
-    <div class="hd"><span class="kick">novo na versão 2027</span><h2>muito além de <span class="sc">planilha</span></h2><p>beauty book, dica do dia, signo em cada página, autocuidado, habit tracker e 4 capas.</p></div>
+    <div class="hd"><span class="kick">novo na versão 2027</span><h2>muito além de <span class="sc">planilha</span></h2><p>beauty book, trilha do glow up, dica do dia, signo em cada página, autocuidado, habit tracker e 4 capas.</p></div>
     <div class="nv">
       <a href="#planner" data-t="novidade 1-tudo"><img src="img/nv-1-tudo.webp" alt="tudo que tem dentro do planner 2027" loading="lazy"></a>
       <a href="#planner" data-t="novidade 2-beauty"><img src="img/nv-2-beauty.webp" alt="beauty book com guia de make" loading="lazy"></a>
       <a href="#planner" data-t="novidade 3-signo"><img src="img/nv-3-signo.webp" alt="signo do dia em cada página" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 9-trilha"><img src="img/nv-9-trilha.webp" alt="trilha do glow up em 8 etapas" loading="lazy"></a>
       <a href="#planner" data-t="novidade 4-dicas"><img src="img/nv-4-dicas.webp" alt="dica do dia de filme, série e make" loading="lazy"></a>
       <a href="#planner" data-t="novidade 5-autocuidado"><img src="img/nv-5-autocuidado.webp" alt="autocuidado e spa em casa" loading="lazy"></a>
       <a href="#planner" data-t="novidade 6-habitos"><img src="img/nv-6-habitos.webp" alt="habit tracker, humor, água e sono" loading="lazy"></a>
@@ -287,9 +303,10 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
       <div class="sw" aria-hidden="true"><i style="background:#e6c9c4"></i><i style="background:#ebe4d4"></i><i style="background:#a3af98"></i><i style="background:#d9cbdb"></i><i style="background:#1d2638"></i><i style="background:#d59a7d"></i></div>
       <div class="swl">6 estilos inclusos: romântica, clean girl, wellness, sonhadora, ceo e aconchego</div>
       <ul class="ul">
-        <li>1.306 páginas, todas com hiperlinks, e 4 opções de capa</li>
+        <li>1.318 páginas, todas com hiperlinks, e 4 opções de capa</li>
         <li>365 páginas diárias com dica do dia + diário para cada dia</li>
         <li>beauty book: make, skincare, cabelo, unhas e glow up de 30 dias</li>
+        <li>trilha do glow up: 8 etapas passo a passo, com missões e hábito de 21 dias</li>
         <li>clube das garotas: filmes, séries, doramas, livros e ideias de date</li>
         <li>habit tracker, água e sono, humor do ano, metas SMART e manifestação</li>
         <li>autocuidado, spa em casa, saúde, ciclo, treinos e viagens</li>
@@ -331,7 +348,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
     <div class="hd"><span class="kick">veja por dentro</span><h2>toque e <span class="sc">navegue</span></h2><p>um toque na aba e você já está na página certa.</p></div>
     <div class="tab"><div class="scr"><img id="dimg" src="img/pg-capa.webp" alt="página do planner"></div></div>
     <div class="tabs" id="dtabs">
-      <button class="on" data-p="capa">capa</button><button data-p="indice">índice</button><button data-p="janeiro">janeiro</button><button data-p="metas">metas</button><button data-p="habitos">hábitos</button><button data-p="beleza">beauty book</button><button data-p="looks">makes</button><button data-p="skin">skincare</button><button data-p="filmes">filmes</button><button data-p="tracker">habit tracker</button><button data-p="humor">humor do ano</button><button data-p="glow">glow up</button><button data-p="autocuidado">autocuidado</button><button data-p="capas">capas</button><button data-p="semana">semana</button><button data-p="dia">dia</button><button data-p="diario">diário</button><button data-p="reflexao">reflexão</button>
+      <button class="on" data-p="capa">capa</button><button data-p="indice">índice</button><button data-p="janeiro">janeiro</button><button data-p="metas">metas</button><button data-p="habitos">hábitos</button><button data-p="beleza">beauty book</button><button data-p="looks">makes</button><button data-p="skin">skincare</button><button data-p="filmes">filmes</button><button data-p="tracker">habit tracker</button><button data-p="humor">humor do ano</button><button data-p="trilha">trilha glow up</button><button data-p="glow">glow up</button><button data-p="autocuidado">autocuidado</button><button data-p="capas">capas</button><button data-p="semana">semana</button><button data-p="dia">dia</button><button data-p="diario">diário</button><button data-p="reflexao">reflexão</button>
     </div>
     <p class="cap" id="dcap">a capa do estilo que você escolher, com o seu ano.</p>
   </div>
@@ -346,15 +363,11 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 
 <section id="estilos" style="padding-top:20px">
   <div class="wrap rv">
-    <div class="hd"><span class="kick">6 estilos</span><h2>um deles é <span class="sc">você</span></h2><p>você recebe todos e troca quando quiser.</p></div>
-    <div class="est">
-      <figure><img src="img/capa-rose.webp" alt="estilo romântica" loading="lazy"><figcaption>romântica</figcaption></figure>
-      <figure><img src="img/capa-creme.webp" alt="estilo clean girl" loading="lazy"><figcaption>clean girl</figcaption></figure>
-      <figure><img src="img/capa-salvia.webp" alt="estilo wellness" loading="lazy"><figcaption>wellness</figcaption></figure>
-      <figure><img src="img/capa-lavanda.webp" alt="estilo sonhadora" loading="lazy"><figcaption>sonhadora</figcaption></figure>
-      <figure><img src="img/capa-noite.webp" alt="estilo ceo" loading="lazy"><figcaption>ceo</figcaption></figure>
-      <figure><img src="img/capa-terracota.webp" alt="estilo aconchego" loading="lazy"><figcaption>aconchego</figcaption></figure>
-    </div>
+    <div class="hd"><span class="kick">6 estilos</span><h2>um deles é <span class="sc">você</span></h2><p>toque num estilo e veja as mesmas páginas no visual dele. você recebe os 6 e troca quando quiser.</p></div>
+    <div class="stchips" id="stchips"><button class="stc on" data-st="rose" data-mood="meiga e delicada" data-t="estilo romântica"><i style="background:#e6c9c4"></i>romântica</button><button class="stc" data-st="creme" data-mood="clean e minimalista" data-t="estilo clean girl"><i style="background:#ebe4d4"></i>clean girl</button><button class="stc" data-st="salvia" data-mood="natural e calma" data-t="estilo wellness"><i style="background:#a3af98"></i>wellness</button><button class="stc" data-st="lavanda" data-mood="lilás e sonhadora" data-t="estilo sonhadora"><i style="background:#d9cbdb"></i>sonhadora</button><button class="stc" data-st="noite" data-mood="sóbria e elegante" data-t="estilo ceo"><i style="background:#1d2638"></i>ceo</button><button class="stc" data-st="terracota" data-mood="quentinha e acolhedora" data-t="estilo aconchego"><i style="background:#d59a7d"></i>aconchego</button></div>
+    <p class="stmood" id="stmood">romântica: meiga e delicada</p>
+    <div class="stview"><div class="stfr"><img id="stimg" src="img/st-rose-capa.webp" alt="página do planner no estilo romântica"></div></div>
+    <div class="stthumbs" id="stthumbs"><button class="stt on" data-pg="capa" aria-label="capa"><img src="img/st-rose-capa.webp" alt="" loading="lazy"><span>capa</span></button><button class="stt" data-pg="m01" aria-label="mês"><img src="img/st-rose-m01.webp" alt="" loading="lazy"><span>mês</span></button><button class="stt" data-pg="d0101" aria-label="dia"><img src="img/st-rose-d0101.webp" alt="" loading="lazy"><span>dia</span></button><button class="stt" data-pg="beleza" aria-label="beauty book"><img src="img/st-rose-beleza.webp" alt="" loading="lazy"><span>beauty book</span></button><button class="stt" data-pg="tg" aria-label="trilha glow up"><img src="img/st-rose-tg.webp" alt="" loading="lazy"><span>trilha glow up</span></button><button class="stt" data-pg="hg01" aria-label="habit tracker"><img src="img/st-rose-hg01.webp" alt="" loading="lazy"><span>habit tracker</span></button></div>
   </div>
 </section>
 
@@ -440,12 +453,12 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 (function(){
   var P={
     planner:{n:'Soft Life Planner 2027',k:'o mais completo',b:'lançamento',p:47,de:67,ck:'https://pay.cakto.com.br/x4n7287_1408248',
-      img:['p-planner','nv-1-tudo','nv-2-beauty','nv-3-signo','nv-4-dicas','nv-5-autocuidado','nv-6-habitos','nv-7-capas','pg-dia','pg-beleza','pg-filmes','m-aberto-mesa'],
+      img:['p-planner','nv-1-tudo','nv-2-beauty','nv-3-signo','nv-9-trilha','nv-4-dicas','nv-5-autocuidado','nv-6-habitos','nv-7-capas','pg-dia','pg-beleza','pg-filmes','m-aberto-mesa'],
       d:'o planner digital para tablet que organiza o seu ano inteiro: do calendário anual até a página de cada dia, com hiperlinks em tudo para você navegar com um toque.',
-      l:['1.306 páginas datadas de janeiro a dezembro de 2027, com 4 opções de capa','6 estilos: romântica, clean girl, wellness, sonhadora, ceo e aconchego','365 páginas diárias com dica do dia (filme, série, make, skincare, autocuidado)','beauty book: subtom, pele, olhos, boca, contorno, 6 makes prontas, skincare, cabelo, unhas e glow up de 30 dias','clube das garotas: filmes e séries por clima, doramas, livros, ideias de date e de fim de semana','metas SMART, plano de ação, foco do mês, manifestação, vision board e 27 para 2027','habit tracker, hábitos em roda, água e sono, humor e sono do ano','autocuidado, rotina, spa em casa, kit dia ruim, saúde, ciclo, treinos, receitas, estudos e viagens','planner 2026 de presente e versão para imprimir']},
+      l:['1.318 páginas datadas de janeiro a dezembro de 2027, com 4 opções de capa','6 estilos: romântica, clean girl, wellness, sonhadora, ceo e aconchego','365 páginas diárias com dica do dia (filme, série, make, skincare, autocuidado)','beauty book: subtom, pele, olhos, boca, contorno, 6 makes prontas, skincare, cabelo, unhas e glow up de 30 dias','trilha do glow up: mapa, ponto de partida, 8 etapas (reset, pele, cabelo, corpo, nutrir, mente, estilo, brilhar), progresso e chegada','clube das garotas: filmes e séries por clima, doramas, livros, ideias de date e de fim de semana','metas SMART, plano de ação, foco do mês, manifestação, vision board e 27 para 2027','habit tracker, hábitos em roda, água e sono, humor e sono do ano','autocuidado, rotina, spa em casa, kit dia ruim, saúde, ciclo, treinos, receitas, estudos e viagens','planner 2026 de presente e versão para imprimir']},
     biblioteca:{n:'Biblioteca Digital Soft Life 2027',k:'leve tudo com 53% off',b:'tudo',p:97,de:207.8,ck:'https://pay.cakto.com.br/bqxdk96_1408569',img:['p-biblioteca','p-planner','p-study','p-medicina','p-direito','p-psicologia','p-creator','p-financeiro','p-stickers'],
       d:'a coleção inteira de 2027 em uma compra só: o planner, os cadernos de estudo, o creator, as planilhas financeiras e as figurinhas. Separado sairia R$ 207,80.',
-      l:['Soft Life Planner 2027 (6 estilos, 1.306 páginas)','Soft Life Study 2027 (20 matérias)','Study Medicina, Direito e Psicologia','Soft Life Creator','Planilhas Financeiras 2027','Pacote de Figurinhas (129)','acesso imediato no seu e-mail']},
+      l:['Soft Life Planner 2027 (6 estilos, 1.318 páginas)','Soft Life Study 2027 (20 matérias)','Study Medicina, Direito e Psicologia','Soft Life Creator','Planilhas Financeiras 2027','Pacote de Figurinhas (129)','acesso imediato no seu e-mail']},
     financeiro:{n:'Planilhas Financeiras 2027',k:'o seu dinheiro com leveza',b:'novo',p:19.9,ck:'https://pay.cakto.com.br/9w4pvrv_1408568',img:['p-financeiro','pg-fin-anual','pg-orcamento','pg-financas','pg-cofrinho'],
       d:'planilhas digitais no mesmo estilo do seu planner, com somas automáticas no Acrobat Reader: o mês inteiro organizado e o ano em um resumo.',
       l:['visão anual que se soma sozinha','orçamento 50/30/20','12 meses: entradas, contas fixas, variáveis e cartão','contas do ano e assinaturas','desafio 52 semanas (R$ 6.890 guardados)','reserva de emergência e compras planejadas','6 estilos']},
@@ -510,7 +523,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   tick();setInterval(tick,1000);
 
   // demo
-  var C={capa:'a capa do estilo que você escolher, com o seu ano.',indice:'o índice leva você a qualquer parte do planner com um toque.',janeiro:'cada mês tem o calendário e os atalhos para as semanas e os dias.',metas:'metas do mês por área da vida, com intenção e próximos passos.',habitos:'hábitos em roda: pinte um raio por dia e veja o mês tomar forma.',beleza:'o beauty book: guia de make, skincare, cabelo e unhas, com espaço para anotar o que funciona em você.',looks:'6 makes prontas, do 5 minutos à festa, em checklist.',skin:'a ordem certa do skincare e o que combina (e o que não combina).',filmes:'o clube das garotas: filmes, séries e doramas para cada clima.',tracker:'habit tracker do mês: 16 hábitos, um quadradinho por dia.',humor:'humor do ano: pinte um quadradinho por dia e veja o seu ano em cores.',glow:'glow up de 30 dias: uma tarefinha por dia para riscar.',autocuidado:'autocuidado pelo tempo que você tem: 5 minutos, 15 minutos, 1 hora ou um dia inteiro.',capas:'4 capas para escolher a sua favorita.',semana:'a semana inteira de uma vez, com os dias clicáveis.',dia:'agenda, prioridades, tarefas, água, humor, refeições e uma dica nova por dia (são 365).',diario:'uma página de diário para cada dia do ano.',reflexao:'no fim do mês, um espaço para olhar o que funcionou.'};
+  var C={capa:'a capa do estilo que você escolher, com o seu ano.',indice:'o índice leva você a qualquer parte do planner com um toque.',janeiro:'cada mês tem o calendário e os atalhos para as semanas e os dias.',metas:'metas do mês por área da vida, com intenção e próximos passos.',habitos:'hábitos em roda: pinte um raio por dia e veja o mês tomar forma.',beleza:'o beauty book: guia de make, skincare, cabelo e unhas, com espaço para anotar o que funciona em você.',looks:'6 makes prontas, do 5 minutos à festa, em checklist.',skin:'a ordem certa do skincare e o que combina (e o que não combina).',filmes:'o clube das garotas: filmes, séries e doramas para cada clima.',tracker:'habit tracker do mês: 16 hábitos, um quadradinho por dia.',humor:'humor do ano: pinte um quadradinho por dia e veja o seu ano em cores.',trilha:'a trilha do glow up: um mapa com 8 etapas, cada uma com missões, hábito de 21 dias e recompensa.',glow:'glow up de 30 dias: uma tarefinha por dia para riscar.',autocuidado:'autocuidado pelo tempo que você tem: 5 minutos, 15 minutos, 1 hora ou um dia inteiro.',capas:'4 capas para escolher a sua favorita.',semana:'a semana inteira de uma vez, com os dias clicáveis.',dia:'agenda, prioridades, tarefas, água, humor, refeições e uma dica nova por dia (são 365).',diario:'uma página de diário para cada dia do ano.',reflexao:'no fim do mês, um espaço para olhar o que funcionou.'};
   var img=document.getElementById('dimg'),cap=document.getElementById('dcap');
   document.getElementById('dtabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
     this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
@@ -525,6 +538,16 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   function f(){var r=pl.getBoundingClientRect();fix.classList.toggle('on',r.bottom<0&&!sh.classList.contains('on'))}
   addEventListener('scroll',f,{passive:true});f();
   if(window.SL)SL.watchOffer(pl);
+})();
+</script>
+<script>
+(function(){var st='rose',pg='capa',img=document.getElementById('stimg');if(!img)return;
+function show(){img.style.opacity=.3;var n=new Image();n.onload=function(){img.src=n.src;img.style.opacity=1};n.src='img/st-'+st+'-'+pg+'.webp';
+document.querySelectorAll('.stt img').forEach(function(t){t.src='img/st-'+st+'-'+t.parentNode.dataset.pg+'.webp'})}
+document.querySelectorAll('.stc').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.stc').forEach(function(x){x.classList.remove('on')});b.classList.add('on');st=b.dataset.st;
+document.getElementById('stmood').textContent=b.textContent.trim()+': '+b.dataset.mood;img.alt='página do planner no estilo '+b.textContent.trim();show()})});
+document.querySelectorAll('.stt').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.stt').forEach(function(x){x.classList.remove('on')});b.classList.add('on');pg=b.dataset.pg;show()})});
+['creme','salvia','lavanda','noite','terracota'].forEach(function(e){setTimeout(function(){(new Image()).src='img/st-'+e+'-capa.webp'},2500)});
 })();
 </script>
 </body>
