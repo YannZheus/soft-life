@@ -3,8 +3,8 @@
 (function(w,d){
   var C=w.SL={
     PIXEL:'2525646797970641',                                // conjunto de dados "Soft Life Planner"
-    CK:'https://pay.cakto.com.br/x4n7287_1408248',          // checkout do planner 2027
-    PRICE:47, CUR:'BRL', ID:'soft-life-planner-2027',
+    CK:'https://pay.cakto.com.br/ts568zz_1409559',          // checkout do Soft Life Essential (13,70)
+    PRICE:13.70, CUR:'BRL', ID:'soft-life-essential-2027',
     LEAD_URL:'',
     WA:'5588997910423'
   };
