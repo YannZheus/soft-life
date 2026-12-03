@@ -4,34 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Soft Life · planners digitais com leveza</title>
-<meta name="description" content="Soft Life: planners digitais para tablet com hiperlinks, 6 estilos e versão para imprimir. Planner 2027, Study, Profissão e Creator.">
+<meta name="description" content="Soft Life: planners digitais para tablet com hiperlinks, 6 estilos e versão para imprimir. Planner 2027, Study (Medicina, Direito, Psicologia) e Creator.">
 <meta property="og:title" content="Soft Life · planners digitais">
 <meta property="og:description" content="não é sobre fazer mais. é sobre fazer com leveza.">
 <meta property="og:image" content="img/p-planner.webp">
 <meta name="theme-color" content="#fbf5f3">
 <link rel="icon" href="img/softlife-laco-rose.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cormorant:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="assets/track.js"></script>
 <style>
-:root{--bg:#fbf5f3;--rose:#f3e1dd;--rose2:#e8c9c3;--ink:#5b3a3f;--ink2:#8a6469;--acc:#b97f87;--gold:#b08a52;--card:#fffaf8;--line:#efdfdb}
+:root{--bg:#fbf5f3;--rose:#f3e1dd;--rose2:#e8c9c3;--ink:#3f2529;--ink2:#664449;--acc:#9b4f60;--gold:#86622f;--card:#fffaf8;--line:#efdfdb}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-h1,h2,h3{font-family:"Bodoni Moda",serif;font-weight:400;line-height:1.12}
-.sc{font-family:"Pinyon Script",cursive;font-weight:400;color:var(--acc);letter-spacing:0}
-.kick{display:block;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.12}
+.sc{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;color:var(--acc);letter-spacing:0}
+.kick{display:block;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .hd{text-align:center;margin-bottom:26px}
-.hd h2{font-size:30px;margin-top:8px}.hd h2 .sc{font-size:1.3em}
-.hd p{font-family:Cormorant,serif;font-style:italic;font-size:19px;color:var(--ink2);margin-top:4px}
+.hd h2{font-size:30px;margin-top:8px}.hd h2 .sc{font-size:1em}
+.hd p{font-size:16px;color:var(--ink2);margin-top:4px}
 section{padding:56px 0}
 
 /* faixa de avisos */
-.ann{background:var(--ink);color:#fbeee9;font-size:12.5px;letter-spacing:.05em;text-align:center;height:34px;overflow:hidden;position:relative}
+.ann{background:var(--ink);color:#fff;font-size:13px;letter-spacing:.05em;text-align:center;height:34px;overflow:hidden;position:relative}
 .ann div{position:absolute;inset:0;line-height:34px;white-space:nowrap;opacity:0;transition:opacity .6s;padding:0 12px}
 .ann div.on{opacity:1}.ann b{color:#f5d6a6;font-weight:500}
 
@@ -40,7 +40,7 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
 .top .logo{height:34px}
 .top nav{display:flex;gap:4px}
-.top nav a{font-size:13px;text-decoration:none;padding:6px 10px;border-radius:99px;color:var(--ink2)}
+.top nav a{font-size:14px;text-decoration:none;padding:6px 10px;border-radius:99px;color:var(--ink2)}
 .ic{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;position:relative}
 .ic svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.4}
 @media (max-width:720px){.top nav{display:none}}
@@ -48,11 +48,11 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 /* hero com vídeo */
 .hero{position:relative;overflow:hidden;background:#e9d3ce}
 .hero video,.hero .poster{width:100%;height:min(100svh - 92px,820px);object-fit:cover}
-.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,#00000000 40%,#3a1f2499 100%);display:flex;align-items:flex-end}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,#00000000 30%,#2a1418cc 100%);display:flex;align-items:flex-end}
 .hero .ov .wrap{width:100%;padding-bottom:34px;color:#fff}
-.hero h1{font-size:40px;max-width:520px}.hero h1 .sc{color:#f8dcd6;font-size:1.25em}
-.hero p{font-family:Cormorant,serif;font-style:italic;font-size:21px;opacity:.95;margin:6px 0 18px;max-width:440px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:99px;padding:15px 26px;font:500 15px Jost,sans-serif;letter-spacing:.05em;position:relative;overflow:hidden;box-shadow:0 14px 30px -16px #3a1f24}
+.hero h1{font-size:40px;max-width:520px}.hero h1 .sc{color:#ffe3dd;font-size:1em}
+.hero p{font-size:17px;margin:6px 0 18px;max-width:440px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:99px;padding:15px 26px;font:500 15px Poppins,sans-serif;letter-spacing:.05em;position:relative;overflow:hidden;box-shadow:0 14px 30px -16px #3a1f24}
 .btn.lt{background:#fff;color:var(--ink)}
 .btn.full{display:flex;width:100%}
 .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff45 50%,transparent 65%);transform:translateX(-100%);animation:sh 3.4s infinite}
@@ -60,13 +60,13 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 
 /* selos */
 .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
-.trust div{text-align:center;font-size:12px;color:var(--ink2);line-height:1.3}
+.trust div{text-align:center;font-size:13px;color:var(--ink2);line-height:1.3}
 .trust i{display:block;font-style:normal;font-size:20px;margin-bottom:4px}
 
 /* categorias */
 .cats{display:flex;gap:16px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none;justify-content:center}
 .cats::-webkit-scrollbar{display:none}
-.cats a{flex:none;text-align:center;text-decoration:none;font-size:13px;width:82px}
+.cats a{flex:none;text-align:center;text-decoration:none;font-size:14px;width:82px}
 .cats img{width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto 6px;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--rose2)}
 @media (max-width:560px){.cats{justify-content:flex-start}}
 
@@ -79,22 +79,22 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 .gal .sl img{flex:none;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start}
 .dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
 .dots i{width:6px;height:6px;border-radius:50%;background:var(--rose2)}.dots i.on{background:var(--ink);width:18px;border-radius:9px;transition:width .3s}
-.badge{position:absolute;top:14px;left:14px;background:#fff;color:var(--ink);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border-radius:99px;font-weight:500;z-index:2}
+.badge{position:absolute;top:14px;left:14px;background:#fff;color:var(--ink);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:99px;font-weight:500;z-index:2}
 .badge.g{background:var(--gold);color:#fff}
 .info h3{font-size:30px}
-.stars{color:var(--gold);font-size:13px;letter-spacing:.1em}
+.stars{color:var(--gold);font-size:14px;letter-spacing:.1em}
 .price{display:flex;align-items:baseline;gap:10px;margin:10px 0 2px}
-.price b{font-family:"Bodoni Moda",serif;font-weight:400;font-size:38px}
+.price b{font-family:"Playfair Display",serif;font-weight:600;font-size:38px}
 .price s{color:var(--ink2);font-size:16px}
-.price em{font-style:normal;background:var(--rose);font-size:12px;padding:3px 9px;border-radius:99px;font-weight:500}
-.parc{font-size:13.5px;color:var(--ink2);margin-bottom:14px}
+.price em{font-style:normal;background:var(--rose);font-size:13px;padding:3px 9px;border-radius:99px;font-weight:500}
+.parc{font-size:14px;color:var(--ink2);margin-bottom:14px}
 .ul{list-style:none;display:grid;gap:7px;margin:14px 0 18px;font-size:15px}
 .ul li::before{content:"✓";color:var(--gold);margin-right:9px;font-weight:500}
 .sw{display:flex;gap:8px;margin:10px 0 4px}
 .sw i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
-.swl{font-size:12.5px;color:var(--ink2)}
-.cd{display:flex;gap:8px;margin:0 0 16px;align-items:center;font-size:12.5px;color:var(--ink2)}
-.cd b{background:var(--rose);border-radius:8px;padding:4px 8px;font-family:"Bodoni Moda",serif;font-weight:400;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+.swl{font-size:14px;color:var(--ink2)}
+.cd{display:flex;gap:8px;margin:0 0 16px;align-items:center;font-size:14px;color:var(--ink2)}
+.cd b{background:var(--rose);border-radius:8px;padding:4px 8px;font-family:"Playfair Display",serif;font-weight:400;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
 
 /* grade de produtos */
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
@@ -104,11 +104,11 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 .card .im{position:relative}
 .card .im img{width:100%;aspect-ratio:1;object-fit:cover}
 .card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
-.card h4{font-family:"Bodoni Moda",serif;font-weight:400;font-size:16.5px;line-height:1.2}
-.card .d{font-size:12.5px;color:var(--ink2);margin:4px 0 8px;line-height:1.35}
-.card .p{margin-top:auto;font-size:15px}.card .p b{font-weight:500}.card .p s{color:var(--ink2);font-size:12.5px;margin-left:4px}
-.card .add{margin-top:10px;border:1px solid var(--ink);border-radius:99px;padding:9px;font-size:13px;font-weight:500;text-align:center}
-.card.soon{opacity:.75}.card.soon .add{border-style:dashed;border-color:var(--ink2);color:var(--ink2)}
+.card h4{font-family:"Playfair Display",serif;font-weight:600;font-size:17px;line-height:1.2}
+.card .d{font-size:13.5px;color:var(--ink2);margin:4px 0 8px;line-height:1.35}
+.card .p{margin-top:auto;font-size:15px}.card .p b{font-weight:500}.card .p s{color:var(--ink2);font-size:13px;margin-left:4px}
+.card .add{margin-top:10px;border:1.5px solid var(--ink);border-radius:99px;padding:10px;font-size:14px;font-weight:500;text-align:center}
+.card.soon{opacity:.9}.card.soon .add{border-style:dashed;border-color:var(--ink2);color:var(--ink2)}
 
 /* demo */
 .demo{background:linear-gradient(180deg,var(--bg),#f6e7e3)}
@@ -117,7 +117,7 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 .tab .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 6px;scrollbar-width:none;max-width:560px;margin:0 auto}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;font-size:13.5px}
+.tabs button{flex:none;border:1px solid var(--rose2);background:var(--card);border-radius:99px;padding:8px 14px;font-size:14px}
 .tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .cap{text-align:center;font-size:14px;color:var(--ink2);min-height:44px;margin-top:8px}
 
@@ -127,7 +127,7 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 .est figure{text-align:center}
 .est img{border-radius:8px 14px 14px 8px;box-shadow:0 16px 26px -16px #5b3a3f99;aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s}
 .est figure:hover img{transform:translateY(-4px) rotate(-1deg)}
-.est figcaption{font-family:Cormorant,serif;font-style:italic;font-size:17px;margin-top:8px}
+.est figcaption{font-size:15px;font-weight:500;margin-top:8px}
 
 /* lifestyle mosaico */
 .mos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
@@ -138,15 +138,15 @@ header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter
 /* sobre / manifesto */
 .man{text-align:center;max-width:620px;margin:0 auto}
 .man img{width:58px;margin:0 auto 12px}
-.man p{font-family:Cormorant,serif;font-size:23px;line-height:1.45}
+.man p{font-family:"Playfair Display",serif;font-size:22px;line-height:1.5}
 .man p em{color:var(--acc)}
 
 /* passos */
 .steps{counter-reset:s;display:grid;gap:12px;max-width:620px;margin:0 auto}
 @media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr);max-width:none}}
 .steps div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px 16px 62px;position:relative;font-size:15px}
-.steps div::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--rose);font-family:"Bodoni Moda",serif;display:grid;place-items:center}
-.apps{text-align:center;font-size:13px;color:var(--ink2);margin-top:16px}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--rose);font-family:"Playfair Display",serif;display:grid;place-items:center}
+.apps{text-align:center;font-size:14px;color:var(--ink2);margin-top:16px}
 
 /* faq */
 .faq{max-width:680px;margin:0 auto}
@@ -163,7 +163,7 @@ details ol{padding-left:20px}
 .nos p{font-size:15px;opacity:.9;margin-bottom:18px}
 .nos a{display:inline-block;background:#fbeee9;color:var(--ink);border-radius:99px;padding:12px 22px;text-decoration:none;font-weight:500;font-size:14.5px}
 
-footer{text-align:center;font-size:12.5px;color:var(--ink2);padding:44px 20px 110px;border-top:1px solid var(--line);margin-top:20px}
+footer{text-align:center;font-size:14px;color:var(--ink2);padding:44px 20px 110px;border-top:1px solid var(--line);margin-top:20px}
 footer img{width:130px;margin:0 auto 12px}
 footer .pay{margin-top:12px;letter-spacing:.08em}
 
@@ -214,7 +214,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 <div class="hero">
   <video class="poster" src="img/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="planner Soft Life no tablet, páginas passando"></video>
   <div class="ov"><div class="wrap">
-    <span class="kick" style="color:#f5d6a6">nova coleção 2027</span>
+    <span class="kick" style="color:#fff">nova coleção 2027</span>
     <h1>o seu ano, <span class="sc">com leveza</span></h1>
     <p>planners digitais bonitos, completos e cheios de hiperlinks para organizar a rotina, as metas e o dinheiro.</p>
     <a class="btn lt" href="#planner" data-t="hero ver planner">conhecer o planner 2027</a>
@@ -232,7 +232,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
     <div class="cats">
       <a href="#planner" data-t="cat planner"><img src="img/c-planner.webp" alt="">planner 2027</a>
       <a href="#colecao" data-p="study" data-t="cat estudos"><img src="img/c-estudos.webp" alt="">estudos</a>
-      <a href="#colecao" data-p="profissao" data-t="cat profissao"><img src="img/c-profissao.webp" alt="">faculdade</a>
+      <a href="#colecao" data-p="medicina" data-t="cat faculdade"><img src="img/c-profissao.webp" alt="">faculdade</a>
       <a href="#colecao" data-p="creator" data-t="cat creator"><img src="img/c-creator.webp" alt="">creator</a>
       <a href="#papel" data-t="cat imprimir"><img src="img/c-imprimir.webp" alt="">para imprimir</a>
     </div>
@@ -393,9 +393,15 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
     study:{n:'Soft Life Study 2027',k:'para estudar com leveza',b:'novo',p:27.9,ck:'https://pay.cakto.com.br/cmbn7pv_1408249',img:['p-study'],
       d:'o caderno digital de estudos da coleção: 20 matérias com abas, provas, notas, rotina de estudo e revisão, tudo com hiperlinks e nos 6 estilos.',
       l:['caderno de 20 matérias com abas clicáveis','calendário de provas, horário de aulas, notas e médias','plano semanal, pomodoro e horas estudadas','flashcards, revisão espaçada, fichamento e redação ENEM','6 estilos, 289 páginas']},
-    profissao:{n:'Study da Profissão',k:'para quem cursa medicina, direito ou psicologia',b:'novo',p:27,ck:'https://pay.cakto.com.br/x8t3xvz_1408250',img:['p-profissao'],
-      d:'o Soft Life Study com páginas feitas para o seu curso: medicina, direito ou psicologia. tudo o que o Study tem, mais as ferramentas que a sua faculdade pede.',
-      l:['edições para medicina, direito e psicologia','direito: lei seca, jurisprudência e casos','calendário de provas, horário de aulas e notas','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
+    medicina:{n:'Soft Life Study Medicina',k:'para quem cursa medicina',b:'novo',p:27,ck:'https://pay.cakto.com.br/x8t3xvz_1408250',img:['p-medicina'],
+      d:'o caderno digital de quem faz medicina: as matérias do curso com abas, provas e notas, e as páginas que a faculdade pede, de casos clínicos a questões de residência.',
+      l:['16 matérias do curso com abas clicáveis','fichas de doença e de fármaco','casos clínicos e pranchas de anatomia','controle de plantões e questões de residência','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
+    direito:{n:'Soft Life Study Direito',k:'para quem cursa direito',b:'novo',p:27,ck:'https://pay.cakto.com.br/364oqbv_1408417',img:['p-direito'],
+      d:'o caderno digital de quem faz direito: as matérias do curso com abas, provas e notas, e as páginas que a faculdade pede, da lei seca ao cronograma da OAB.',
+      l:['16 matérias do curso com abas clicáveis','lei seca e jurisprudência','quadros comparativos e questões','cronograma OAB, prazos e estágio','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
+    psicologia:{n:'Soft Life Study Psicologia',k:'para quem cursa psicologia',b:'novo',p:27,ck:'https://pay.cakto.com.br/38yn47z_1408418',img:['p-psicologia'],
+      d:'o caderno digital de quem faz psicologia: as matérias do curso com abas, provas e notas, e as páginas que a faculdade pede, dos autores ao diário de estágio.',
+      l:['16 matérias do curso com abas clicáveis','fichas de autor e de transtorno','estágio, supervisão e horas de estágio','diário reflexivo e fichamento de artigos','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
     creator:{n:'Soft Life Creator',k:'para criadoras de conteúdo',b:'novo',p:27,ck:'https://pay.cakto.com.br/37xb9ft_1408251',img:['p-creator'],
       d:'o planner para quem cria conteúdo: perfil, pilares, banco de ideias e ganchos, roteiros, dia de gravação, métricas, publis e preços, tudo em um lugar bonito.',
       l:['calendário e semana de posts de cada mês','banco de ideias, ganchos e roteiros de Reels e stories','dia de gravação, tendências e áudios','métricas, parcerias, mídia kit e meus preços','6 estilos, 81 páginas']}
