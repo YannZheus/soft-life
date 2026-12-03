@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Soft Life · planners digitais com leveza</title>
+<meta name="description" content="Soft Life: planners digitais para tablet com hiperlinks, 6 estilos e versão para imprimir. Planner 2027, Study (Medicina, Direito, Psicologia) e Creator.">
+<meta property="og:title" content="Soft Life · planners digitais">
+<meta property="og:description" content="não é sobre fazer mais. é sobre fazer com leveza.">
+<meta property="og:image" content="img/p-planner.webp">
+<meta name="theme-color" content="#fbf5f3">
+<link rel="icon" href="img/softlife-laco-rose.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="assets/track.js"></script>
+<style>
+:root{--bg:#fbf5f3;--rose:#f3e1dd;--rose2:#e8c9c3;--ink:#3f2529;--ink2:#664449;--acc:#9b4f60;--gold:#86622f;--card:#fffaf8;--line:#efdfdb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.12}
+.sc{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;color:var(--acc);letter-spacing:0}
+.kick{display:block;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.hd{text-align:center;margin-bottom:26px}
+.hd h2{font-size:30px;margin-top:8px}.hd h2 .sc{font-size:1em}
+.hd p{font-size:16px;color:var(--ink2);margin-top:4px}
+section{padding:56px 0}
+
+/* faixa de avisos */
+.ann{background:var(--ink);color:#fff;font-size:13px;letter-spacing:.05em;text-align:center;height:34px;overflow:hidden;position:relative}
+.ann div{position:absolute;inset:0;line-height:34px;white-space:nowrap;opacity:0;transition:opacity .6s;padding:0 12px}
+.ann div.on{opacity:1}.ann b{color:#f5d6a6;font-weight:500}
+
+/* topo */
+header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.top .logo{height:34px}
+.top nav{display:flex;gap:4px}
+.top nav a{font-size:14px;text-decoration:none;padding:6px 10px;border-radius:99px;color:var(--ink2)}
+.ic{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;position:relative}
+.ic svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.4}
+@media (max-width:720px){.top nav{display:none}}
+
+/* hero com vídeo */
+.hero{position:relative;overflow:hidden;background:#e9d3ce}
+.hero video,.hero .poster{width:100%;height:min(100svh - 92px,820px);object-fit:cover}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,#00000000 30%,#2a1418cc 100%);display:flex;align-items:flex-end}
+.hero .ov .wrap{width:100%;padding-bottom:34px;color:#fff}
+.hero h1{font-size:40px;max-width:520px}.hero h1 .sc{color:#ffe3dd;font-size:1em}
+.hero p{font-size:17px;margin:6px 0 18px;max-width:440px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:99px;padding:15px 26px;font:500 15px Poppins,sans-serif;letter-spacing:.05em;position:relative;overflow:hidden;box-shadow:0 14px 30px -16px #3a1f24}
+.btn.lt{background:#fff;color:var(--ink)}
+.btn.full{display:flex;width:100%}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff45 50%,transparent 65%);transform:translateX(-100%);animation:sh 3.4s infinite}
+@keyframes sh{60%,100%{transform:translateX(100%)}}
+
+/* selos */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+.trust div{text-align:center;font-size:13px;color:var(--ink2);line-height:1.3}
+.trust i{display:block;font-style:normal;font-size:20px;margin-bottom:4px}
+
+/* categorias */
+.cats{display:flex;gap:16px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none;justify-content:center}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;text-align:center;text-decoration:none;font-size:14px;width:82px}
+.cats img{width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto 6px;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--rose2)}
+@media (max-width:560px){.cats{justify-content:flex-start}}
+
+/* destaque */
+.feat{display:grid;gap:22px;align-items:center}
+@media (min-width:860px){.feat{grid-template-columns:1.1fr 1fr}}
+.gal{position:relative}
+.gal .sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:22px;scrollbar-width:none}
+.gal .sl::-webkit-scrollbar{display:none}
+.gal .sl img{flex:none;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rose2)}.dots i.on{background:var(--ink);width:18px;border-radius:9px;transition:width .3s}
+.badge{position:absolute;top:14px;left:14px;background:#fff;color:var(--ink);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:99px;font-weight:500;z-index:2}
+.badge.g{background:var(--gold);color:#fff}
+.info h3{font-size:30px}
+.stars{color:var(--gold);font-size:14px;letter-spacing:.1em}
+.price{display:flex;align-items:baseline;gap:10px;margin:10px 0 2px}
+.price b{font-family:"Playfair Display",serif;font-weight:600;font-size:38px}
+.price s{color:var(--ink2);font-size:16px}
+.price em{font-style:normal;background:var(--rose);font-size:13px;padding:3px 9px;border-radius:99px;font-weight:500}
+.parc{font-size:14px;color:var(--ink2);margin-bottom:14px}
+.ul{list-style:none;display:grid;gap:7px;margin:14px 0 18px;font-size:15px}
+.ul li::before{content:"✓";color:var(--gold);margin-right:9px;font-weight:500}
+.sw{display:flex;gap:8px;margin:10px 0 4px}
+.sw i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.swl{font-size:14px;color:var(--ink2)}
+.cd{display:flex;gap:8px;margin:0 0 16px;align-items:center;font-size:14px;color:var(--ink2)}
+.cd b{background:var(--rose);border-radius:8px;padding:4px 8px;font-family:"Playfair Display",serif;font-weight:400;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* grade de produtos */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media (min-width:860px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;text-align:left;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-3px);box-shadow:0 24px 40px -30px #5b3a3f}
+.card .im{position:relative}
+.card .im img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.card h4{font-family:"Playfair Display",serif;font-weight:600;font-size:17px;line-height:1.2}
+.card .d{font-size:13.5px;color:var(--ink2);margin:4px 0 8px;line-height:1.35}
+.card .p{margin-top:auto;font-size:15px}.card .p b{font-weight:500}.card .p s{color:var(--ink2);font-size:13px;margin-left:4px}
+.card .add{margin-top:10px;border:1.5px solid var(--ink);border-radius:99px;padding:10px;font-size:14px;font-weight:500;text-align:center}
+.card.soon{opacity:.9}.card.soon .add{border-style:dashed;border-color:var(--ink2);color:var(--ink2)}
+
+/* demo */
+.demo{background:linear-gradient(180deg,var(--bg),#f6e7e3)}
+.tab{background:#2b2124;border-radius:28px;padding:13px;box-shadow:0 34px 60px -28px #3a242899;max-width:420px;margin:0 auto}
+.tab .scr{border-radius:14px;overflow:hidden;background:#fff;aspect-ratio:3/4;position:relative}
+.tab .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 6px;scrollbar-width:none;max-width:560px;margin:0 auto}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1px solid var(--rose2);background:var(--card);border-radius:99px;padding:8px 14px;font-size:14px}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cap{text-align:center;font-size:14px;color:var(--ink2);min-height:44px;margin-top:8px}
+
+/* estilos */
+.est{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:640px;margin:0 auto}
+@media (min-width:860px){.est{grid-template-columns:repeat(6,1fr);max-width:none}}
+.est figure{text-align:center}
+.est img{border-radius:8px 14px 14px 8px;box-shadow:0 16px 26px -16px #5b3a3f99;aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s}
+.est figure:hover img{transform:translateY(-4px) rotate(-1deg)}
+.est figcaption{font-size:15px;font-weight:500;margin-top:8px}
+
+/* lifestyle mosaico */
+.mos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:860px){.mos{grid-template-columns:repeat(4,1fr)}}
+.mos img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.mos .w{grid-column:span 2;aspect-ratio:auto;height:100%}
+
+/* sobre / manifesto */
+.man{text-align:center;max-width:620px;margin:0 auto}
+.man img{width:58px;margin:0 auto 12px}
+.man p{font-family:"Playfair Display",serif;font-size:22px;line-height:1.5}
+.man p em{color:var(--acc)}
+
+/* passos */
+.steps{counter-reset:s;display:grid;gap:12px;max-width:620px;margin:0 auto}
+@media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr);max-width:none}}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px 16px 62px;position:relative;font-size:15px}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--rose);font-family:"Playfair Display",serif;display:grid;place-items:center}
+.apps{text-align:center;font-size:14px;color:var(--ink2);margin-top:16px}
+
+/* faq */
+.faq{max-width:680px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 18px;margin-bottom:10px}
+summary{list-style:none;cursor:pointer;padding:16px 26px 16px 0;position:relative;font-weight:400;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--acc);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p,details ol{padding:0 0 16px;font-size:14.5px;color:var(--ink2)}
+details ol{padding-left:20px}
+
+.nos{text-align:center;background:var(--ink);color:#fbeee9;border-radius:26px;padding:34px 22px;max-width:680px;margin:0 auto}
+.nos h3{font-size:27px;margin-bottom:8px}.nos h3 .sc{color:#f5d6a6;font-size:1.25em}
+.nos p{font-size:15px;opacity:.9;margin-bottom:18px}
+.nos a{display:inline-block;background:#fbeee9;color:var(--ink);border-radius:99px;padding:12px 22px;text-decoration:none;font-weight:500;font-size:14.5px}
+
+footer{text-align:center;font-size:14px;color:var(--ink2);padding:44px 20px 110px;border-top:1px solid var(--line);margin-top:20px}
+footer img{width:130px;margin:0 auto 12px}
+footer .pay{margin-top:12px;letter-spacing:.08em}
+
+/* página do produto (folha) */
+.sheet{position:fixed;inset:0;z-index:80;display:none}
+.sheet.on{display:block}
+.sheet .bk{position:absolute;inset:0;background:#2b1a1d80;opacity:0;transition:opacity .3s}
+.sheet.in .bk{opacity:1}
+.sheet .pn{position:absolute;left:0;right:0;bottom:0;max-height:92svh;overflow:auto;background:var(--bg);border-radius:26px 26px 0 0;transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1);padding:10px 18px calc(110px + env(safe-area-inset-bottom))}
+@media (min-width:860px){.sheet .pn{left:auto;top:0;width:520px;max-height:none;border-radius:0;transform:translateX(100%)}}
+.sheet.in .pn{transform:none}
+.grab{width:44px;height:5px;border-radius:9px;background:var(--rose2);margin:4px auto 12px}
+.x{position:absolute;right:14px;top:12px;width:38px;height:38px;border-radius:50%;background:var(--card);font-size:20px;z-index:3}
+.pn .gal .sl img{aspect-ratio:1}
+.pn h3{font-size:27px;margin-top:16px}
+.pn .txt{font-size:15px;color:var(--ink2);margin-top:8px}
+.pn .buy{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(0deg,var(--bg) 75%,transparent)}
+@media (min-width:860px){.pn .buy{left:auto;width:520px}}
+
+/* cta fixo */
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(0deg,var(--bg) 70%,transparent);transform:translateY(120%);transition:transform .35s}
+.fix.on{transform:none}
+.fix .btn{max-width:520px;margin:0 auto;display:flex;padding:14px}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.btn::after{animation:none}.rv{opacity:1;transform:none}}
+@media (min-width:860px){.hero h1{font-size:54px}.hd h2{font-size:38px}}
+.nv{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 18px 14px;margin:0 -18px;scrollbar-width:none}
+.nv::-webkit-scrollbar{display:none}
+.nv a{flex:none;width:78%;max-width:340px;scroll-snap-align:center;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px -22px #3a1f24;display:block}
+.nv img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.nvh{text-align:center;font-size:13px;color:var(--gold);margin-top:2px}
+@media (min-width:860px){.nv a{width:300px}}
+.stchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:640px;margin:0 auto}
+.stc{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 15px;font:500 14px Poppins,sans-serif;color:var(--ink);cursor:pointer;transition:.2s}
+.stc i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
+.stc.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stmood{text-align:center;font-size:14px;color:var(--gold);margin:12px 0 14px;letter-spacing:.04em}
+.stview{display:flex;justify-content:center}
+.stfr{width:min(100%,430px);background:#1d1a1b;padding:12px;border-radius:28px;box-shadow:0 30px 50px -24px #3a1f24}
+.stfr img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;transition:opacity .25s}
+.stthumbs{display:flex;gap:10px;overflow-x:auto;justify-content:center;padding:16px 2px 4px;scrollbar-width:none}
+.stthumbs::-webkit-scrollbar{display:none}
+.stt{flex:none;width:76px;border:0;background:none;padding:0;cursor:pointer;font:500 11px Poppins,sans-serif;color:var(--ink);text-align:center}
+.stt img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;border:2px solid transparent;opacity:.75}
+.stt.on img{border-color:var(--ink);opacity:1}
+.stt span{display:block;margin-top:4px;line-height:1.2}
+@media (max-width:560px){.stthumbs{justify-content:flex-start}}
+.mds{display:flex;flex-direction:column;gap:10px;max-width:760px;margin:0 auto}
+.md{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;padding:0!important;margin:0!important}
+.md summary{padding-right:44px!important;position:relative}
+.md summary::after{right:18px!important;top:50%!important;margin-top:-14px}
+.md summary{list-style:none;display:flex;align-items:center;gap:14px;padding:16px 18px;cursor:pointer}
+.md summary::-webkit-details-marker{display:none}
+.mdn{font-family:'Playfair Display',serif;font-size:24px;color:var(--gold);min-width:32px}
+.mdh{flex:1;display:flex;flex-direction:column;gap:3px}
+.mdh b{font-weight:600;font-size:16px}
+.mdh small{font-size:12.5px;line-height:1.4;opacity:.75}
+.mdi{font-size:24px;line-height:1;color:var(--gold);transition:transform .25s}
+.md[open] .mdi{transform:rotate(45deg)}
+.mdr{display:flex;gap:10px;overflow-x:auto;padding:0 18px 18px;scrollbar-width:none}
+.mdr::-webkit-scrollbar{display:none}
+.mdt{flex:none;width:130px;border:0;padding:0;background:none;cursor:zoom-in}
+.mdt img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;box-shadow:0 8px 18px -10px #3a1f2466}
+@media (min-width:860px){.mdt{width:150px}}
+.lbx{position:fixed;inset:0;background:rgba(30,18,20,.86);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.lbx.on{display:flex}
+.lbx img{max-width:100%;max-height:90vh;border-radius:12px}
+.lbx button{position:absolute;top:14px;right:18px;background:#fff;border:0;border-radius:50%;width:40px;height:40px;font-size:24px;cursor:pointer}
+</style>
+</head>
+<body>
+
+<div class="ann" aria-live="polite">
+  <div class="on">planner 2027 por <b>R$ 47</b> até 10/12</div>
+  <div>acesso imediato · pix ou 12x</div>
+  <div>garantia de 7 dias</div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#colecao" class="ic" aria-label="ver a coleção"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+    <a href="#" aria-label="Soft Life, início"><img class="logo" src="img/softlife-horizontal-rose.svg" alt="Soft Life"></a>
+    <nav><a href="#novidades">novidades</a><a href="#modulos">módulos</a><a href="#colecao">coleção</a><a href="#demo">por dentro</a><a href="#estilos">estilos</a><a href="#duvidas">dúvidas</a></nav>
+    <a href="#colecao" class="ic" aria-label="sacola" data-t="topo sacola"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
+  </div>
+</header>
+
+<div class="hero">
+  <video class="poster" src="img/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="planner Soft Life no tablet, páginas passando"></video>
+  <div class="ov"><div class="wrap">
+    <span class="kick" style="color:#fff">nova coleção 2027</span>
+    <h1>o seu ano, <span class="sc">com leveza</span></h1>
+    <p>planners digitais bonitos, completos e cheios de hiperlinks para organizar a rotina, as metas, a beleza e o autocuidado.</p>
+    <a class="btn lt" href="#novidades" data-t="hero ver novidades">ver tudo que tem dentro</a>
+  </div></div>
+</div>
+
+<div class="wrap">
+  <div class="trust">
+    <div><i>⚡</i>acesso imediato</div><div><i>💳</i>pix ou 12x</div><div><i>🎀</i>garantia de 7 dias</div><div><i>💬</i>suporte no WhatsApp</div>
+  </div>
+</div>
+
+<section style="padding-top:30px;padding-bottom:20px">
+  <div class="wrap">
+    <div class="cats">
+      <a href="#planner" data-t="cat planner"><img src="img/c-planner.webp" alt="">planner 2027</a>
+      <a href="#colecao" data-p="study" data-t="cat estudos"><img src="img/c-estudos.webp" alt="">estudos</a>
+      <a href="#colecao" data-p="medicina" data-t="cat faculdade"><img src="img/c-profissao.webp" alt="">faculdade</a>
+      <a href="#colecao" data-p="creator" data-t="cat creator"><img src="img/c-creator.webp" alt="">creator</a>
+      <a href="#papel" data-t="cat imprimir"><img src="img/c-imprimir.webp" alt="">para imprimir</a>
+    </div>
+  </div>
+</section>
+
+<section id="novidades" style="padding-top:10px;padding-bottom:10px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">novo na versão 2027</span><h2>muito além de <span class="sc">planilha</span></h2><p>rotina de beleza, meu glow up, meus livrinhos, dica do dia, signo em cada página, habit tracker e 4 capas.</p></div>
+    <div class="nv">
+      <a href="#planner" data-t="novidade 1-tudo"><img src="img/nv-1-tudo.webp" alt="tudo que tem dentro do planner 2027" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 2-beauty"><img src="img/nv-2-beauty.webp" alt="rotina de beleza" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 3-signo"><img src="img/nv-3-signo.webp" alt="signo do dia em cada página" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 9-trilha"><img src="img/nv-9-trilha.webp" alt="meu glow up em 8 áreas" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 10-livrinhos"><img src="img/nv-10-livrinhos.webp" alt="meus livrinhos" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 4-dicas"><img src="img/nv-4-dicas.webp" alt="dica do dia de filme, série e make" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 5-autocuidado"><img src="img/nv-5-autocuidado.webp" alt="autocuidado e spa em casa" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 6-habitos"><img src="img/nv-6-habitos.webp" alt="habit tracker, humor, água e sono" loading="lazy"></a>
+      <a href="#planner" data-t="novidade 7-capas"><img src="img/nv-7-capas.webp" alt="4 opções de capa" loading="lazy"></a>
+      <a href="#biblioteca" data-t="novidade 8-biblioteca"><img src="img/nv-8-biblioteca.webp" alt="Biblioteca completa por R$ 97" loading="lazy"></a>
+    </div>
+    <p class="nvh">arraste para o lado ⟶</p>
+  </div>
+</section>
+
+<section id="modulos" style="padding-top:10px;padding-bottom:10px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">por módulos</span><h2>tudo <span class="sc">organizadinho</span></h2><p>o planner é dividido em 8 módulos. toque em cada um para ver as páginas.</p></div>
+    <div class="mds">
+    <details class="md" open data-t="modulo planejamento"><summary><span class="mdn">01</span><span class="mdh"><b>Planejamento do ano</b><small>calendário, datas, metas, metas SMART, plano de ação, vision board, palavra do ano, roda da vida, 27 para 2027 e listas de desejos</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-ano.webp"><img src="img/md-ano.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-metas.webp"><img src="img/md-metas.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-smart.webp"><img src="img/md-smart.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-visao.webp"><img src="img/md-visao.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-roda.webp"><img src="img/md-roda.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-lista27.webp"><img src="img/md-lista27.webp" alt="página de planejamento do ano" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo agenda"><summary><span class="mdn">02</span><span class="mdh"><b>Agenda: mês, semana e dia</b><small>12 meses, 4 layouts de semana, 365 dias com dica do dia e 365 páginas de diário, tudo clicável</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-m01.webp"><img src="img/md-m01.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-w01.webp"><img src="img/md-w01.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-w01c.webp"><img src="img/md-w01c.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-d0101.webp"><img src="img/md-d0101.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-j0101.webp"><img src="img/md-j0101.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-mr01.webp"><img src="img/md-mr01.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo habitos"><summary><span class="mdn">03</span><span class="mdh"><b>Hábitos e trackers</b><small>habit tracker do mês, hábitos em roda, água e sono, humor do ano, sono do ano e hábitos do ano</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-hg01.webp"><img src="img/md-hg01.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-mh01.webp"><img src="img/md-mh01.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-as01.webp"><img src="img/md-as01.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-humorano.webp"><img src="img/md-humorano.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-habitano.webp"><img src="img/md-habitano.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-fo01.webp"><img src="img/md-fo01.webp" alt="página de hábitos e trackers" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo glowup"><summary><span class="mdn">04</span><span class="mdh"><b>Meu glow up</b><small>8 áreas (pele, cabelo e unhas, corpo, alimentação, mente, estilo, rotina e autoestima) com metas, checklist e hábitos, antes e depois e mês a mês</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-tg.webp"><img src="img/md-tg.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg1.webp"><img src="img/md-tg1.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg-partida.webp"><img src="img/md-tg-partida.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg-progresso.webp"><img src="img/md-tg-progresso.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg-chegada.webp"><img src="img/md-tg-chegada.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-bz-glow.webp"><img src="img/md-bz-glow.webp" alt="página de meu glow up" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo beleza"><summary><span class="mdn">05</span><span class="mdh"><b>Minha rotina de beleza</b><small>semana de beleza, skincare do mês, agenda de cuidados, cabelo, unhas, produtos e validades, wishlist, gastos, makes, looks, minhas cores e foto da pele</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-beleza.webp"><img src="img/md-beleza.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-semana.webp"><img src="img/md-bz-semana.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-agenda.webp"><img src="img/md-bz-agenda.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-makes.webp"><img src="img/md-bz-makes.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-cores.webp"><img src="img/md-bz-cores.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-fotos.webp"><img src="img/md-bz-fotos.webp" alt="página de minha rotina de beleza" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo autocuidado"><summary><span class="mdn">06</span><span class="mdh"><b>Autocuidado e saúde</b><small>autocuidado do mês, rotina, autocuidado rápido, spa em casa, kit dia ruim, saúde, medidas, ciclo, treinos e alimentação</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-bemestar.webp"><img src="img/md-bemestar.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-ac01.webp"><img src="img/md-ac01.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-spa.webp"><img src="img/md-spa.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-diaruim.webp"><img src="img/md-diaruim.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-saude.webp"><img src="img/md-saude.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-fitness.webp"><img src="img/md-fitness.webp" alt="página de autocuidado e saúde" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo livrinhos"><summary><span class="mdn">07</span><span class="mdh"><b>Meus livrinhos e clube das garotas</b><small>24 páginas de livro com capa, progresso e estrelinhas, filmes e séries por clima, livros, dates, noite das garotas e playlists</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-biblioteca.webp"><img src="img/md-biblioteca.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-fl1.webp"><img src="img/md-fl1.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dicas.webp"><img src="img/md-dicas.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dc-filmes.webp"><img src="img/md-dc-filmes.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dc-series.webp"><img src="img/md-dc-series.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dc-date.webp"><img src="img/md-dc-date.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo vida"><summary><span class="mdn">08</span><span class="mdh"><b>Estudos, projetos, viagens e receitas</b><small>estudos, disciplinas, projetos, 8 viagens, 12 receitas, lista de compras, notas e modelos de página</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-estudos.webp"><img src="img/md-estudos.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-projetos.webp"><img src="img/md-projetos.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-viagens.webp"><img src="img/md-viagens.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-vg1.webp"><img src="img/md-vg1.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-receitas.webp"><img src="img/md-receitas.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-notas.webp"><img src="img/md-notas.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button></div></details>
+    </div>
+  </div>
+</section>
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="página ampliada"><img id="lbxi" alt=""><button aria-label="fechar" id="lbxc">×</button></div>
+
+<section id="planner" style="padding-top:20px">
+  <div class="wrap feat rv">
+    <div class="gal" data-gal>
+      <span class="badge g">lançamento</span>
+      <div class="sl">
+        <img src="img/nv-1-tudo.webp" alt="tudo que tem dentro do planner">
+        <img src="img/m-tablet-cama.webp" alt="planner no tablet" loading="lazy">
+        <img src="img/pg-janeiro.webp" alt="página do mês" loading="lazy">
+        <img src="img/m-mesa.webp" alt="planner no tablet e no celular" loading="lazy">
+        <img src="img/pg-dia.webp" alt="página do dia com dica do dia" loading="lazy">
+        <img src="img/pg-beleza.webp" alt="rotina de beleza" loading="lazy">
+        <img src="img/pg-capas.webp" alt="4 opções de capa" loading="lazy">
+        <img src="img/m-aberto-mesa.webp" alt="planner impresso" loading="lazy">
+      </div>
+      <div class="dots"></div>
+    </div>
+    <div class="info">
+      <span class="kick">o mais completo</span>
+      <h3>Soft Life Planner 2027</h3>
+      <div class="price"><b>R$ 47</b><s>R$ 67</s><em>preço de lançamento</em></div>
+      <div class="parc">ou 12x no cartão · acesso imediato</div>
+      <div class="cd">o preço de lançamento acaba em <b id="cd">--</b></div>
+      <div class="sw" aria-hidden="true"><i style="background:#e6c9c4"></i><i style="background:#ebe4d4"></i><i style="background:#a3af98"></i><i style="background:#d9cbdb"></i><i style="background:#1d2638"></i><i style="background:#d59a7d"></i></div>
+      <div class="swl">6 estilos inclusos: romântica, clean girl, wellness, sonhadora, ceo e aconchego</div>
+      <ul class="ul">
+        <li>1.330 páginas, todas com hiperlinks, e 4 opções de capa</li>
+        <li>365 páginas diárias com dica do dia + diário para cada dia</li>
+        <li>rotina de beleza: semana de cuidados, agenda de salão, produtos, wishlist e makes favoritas</li>
+        <li>meu glow up: 8 áreas com metas, checklist, hábitos e antes e depois</li>
+        <li>meus livrinhos: 24 páginas de leitura com capa, progresso e 5 estrelinhas</li>
+        <li>clube das garotas: filmes, séries, doramas, livros e ideias de date</li>
+        <li>habit tracker, água e sono, humor do ano, metas SMART e manifestação</li>
+        <li>autocuidado, spa em casa, saúde, ciclo, treinos e viagens</li>
+        <li>planner 2026 de presente + versão para imprimir</li>
+      </ul>
+      <a class="btn full" href="https://pay.cakto.com.br/x4n7287_1408248" data-ck data-t="destaque comprar planner">quero o meu planner</a>
+      <button class="btn full lt" style="margin-top:10px;box-shadow:none;border:1px solid var(--line)" data-p="planner" data-t="destaque detalhes">ver todos os detalhes</button>
+    </div>
+  </div>
+</section>
+
+<section id="biblioteca" style="padding-top:10px">
+  <div class="wrap feat rv">
+    <div class="gal" data-gal>
+      <span class="badge g">53% off</span>
+      <div class="sl"><img src="img/p-biblioteca.webp" alt="toda a coleção Soft Life 2027" loading="lazy"><img src="img/nv-8-biblioteca.webp" alt="Biblioteca completa por R$ 97" loading="lazy"></div>
+      <div class="dots"></div>
+    </div>
+    <div class="info">
+      <span class="kick">leve tudo</span>
+      <h3>Biblioteca Digital Soft Life 2027</h3>
+      <div class="price"><b>R$ 97</b><s>R$ 207,80</s><em>a coleção inteira</em></div>
+      <div class="parc">ou 12x no cartão · acesso imediato</div>
+      <ul class="ul">
+        <li>Soft Life Planner 2027 (6 estilos)</li>
+        <li>Soft Life Study + Medicina, Direito e Psicologia</li>
+        <li>Soft Life Creator</li>
+        <li>Planilhas Financeiras 2027</li>
+        <li>Pacote de Figurinhas</li>
+      </ul>
+      <a class="btn full" href="https://pay.cakto.com.br/bqxdk96_1408569" data-ck data-t="biblioteca comprar">quero a biblioteca completa</a>
+      <button class="btn full lt" style="margin-top:10px;box-shadow:none;border:1px solid var(--line)" data-p="biblioteca" data-t="biblioteca detalhes">ver o que vem</button>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">veja por dentro</span><h2>toque e <span class="sc">navegue</span></h2><p>um toque na aba e você já está na página certa.</p></div>
+    <div class="tab"><div class="scr"><img id="dimg" src="img/pg-capa.webp" alt="página do planner"></div></div>
+    <div class="tabs" id="dtabs">
+      <button class="on" data-p="capa">capa</button><button data-p="indice">índice</button><button data-p="janeiro">janeiro</button><button data-p="metas">metas</button><button data-p="habitos">hábitos</button><button data-p="beleza">rotina de beleza</button><button data-p="looks">minhas makes</button><button data-p="skin">agenda de cuidados</button><button data-p="filmes">filmes</button><button data-p="tracker">habit tracker</button><button data-p="humor">humor do ano</button><button data-p="trilha">meu glow up</button><button data-p="livros">meus livrinhos</button><button data-p="glow">glow up</button><button data-p="autocuidado">autocuidado</button><button data-p="capas">capas</button><button data-p="semana">semana</button><button data-p="dia">dia</button><button data-p="diario">diário</button><button data-p="reflexao">reflexão</button>
+    </div>
+    <p class="cap" id="dcap">a capa do estilo que você escolher, com o seu ano.</p>
+  </div>
+</section>
+
+<section id="colecao">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">a coleção</span><h2>escolha o <span class="sc">seu</span></h2><p>cada planner pensado para uma parte da sua vida.</p></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="estilos" style="padding-top:20px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">6 estilos</span><h2>um deles é <span class="sc">você</span></h2><p>toque num estilo e veja as mesmas páginas no visual dele. você recebe os 6 e troca quando quiser.</p></div>
+    <div class="stchips" id="stchips"><button class="stc on" data-st="rose" data-mood="meiga e delicada" data-t="estilo romântica"><i style="background:#e6c9c4"></i>romântica</button><button class="stc" data-st="creme" data-mood="clean e minimalista" data-t="estilo clean girl"><i style="background:#ebe4d4"></i>clean girl</button><button class="stc" data-st="salvia" data-mood="natural e calma" data-t="estilo wellness"><i style="background:#a3af98"></i>wellness</button><button class="stc" data-st="lavanda" data-mood="lilás e sonhadora" data-t="estilo sonhadora"><i style="background:#d9cbdb"></i>sonhadora</button><button class="stc" data-st="noite" data-mood="sóbria e elegante" data-t="estilo ceo"><i style="background:#1d2638"></i>ceo</button><button class="stc" data-st="terracota" data-mood="quentinha e acolhedora" data-t="estilo aconchego"><i style="background:#d59a7d"></i>aconchego</button></div>
+    <p class="stmood" id="stmood">romântica: meiga e delicada</p>
+    <div class="stview"><div class="stfr"><img id="stimg" src="img/st-rose-capa.webp" alt="página do planner no estilo romântica"></div></div>
+    <div class="stthumbs" id="stthumbs"><button class="stt on" data-pg="capa" aria-label="capa"><img src="img/st-rose-capa.webp" alt="" loading="lazy"><span>capa</span></button><button class="stt" data-pg="m01" aria-label="mês"><img src="img/st-rose-m01.webp" alt="" loading="lazy"><span>mês</span></button><button class="stt" data-pg="d0101" aria-label="dia"><img src="img/st-rose-d0101.webp" alt="" loading="lazy"><span>dia</span></button><button class="stt" data-pg="beleza" aria-label="rotina de beleza"><img src="img/st-rose-beleza.webp" alt="" loading="lazy"><span>rotina de beleza</span></button><button class="stt" data-pg="tg" aria-label="meu glow up"><img src="img/st-rose-tg.webp" alt="" loading="lazy"><span>meu glow up</span></button><button class="stt" data-pg="hg01" aria-label="habit tracker"><img src="img/st-rose-hg01.webp" alt="" loading="lazy"><span>habit tracker</span></button></div>
+  </div>
+</section>
+
+<section id="papel" style="padding-top:20px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">no tablet ou no papel</span><h2>do jeito que <span class="sc">você</span> gosta</h2><p>use no tablet com a caneta ou imprima só as páginas que quiser.</p></div>
+    <div class="mos">
+      <img src="img/m-aberto-mesa.webp" alt="planner impresso aberto na mesa" loading="lazy">
+      <img src="img/m-teclado.webp" alt="planner no celular" loading="lazy">
+      <img src="img/m-caderno.webp" alt="caderno fechado" loading="lazy">
+      <img src="img/m-aberto-cama.webp" alt="planner impresso na cama" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap rv man">
+    <img src="img/softlife-laco-rose.svg" alt="">
+    <p>a gente acredita que organizar a vida não precisa ser pesado. <em>não é sobre fazer mais. é sobre fazer com leveza.</em> por isso cada página foi desenhada para ser bonita de abrir e simples de usar.</p>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">simples assim</span><h2>como <span class="sc">funciona</span></h2><p>em 5 minutos você já está planejando.</p></div>
+    <div class="steps">
+      <div>você finaliza a compra e recebe o acesso no seu e-mail na hora</div>
+      <div>baixa o PDF do estilo que mais combina com você</div>
+      <div>abre no app de anotações do tablet e começa a usar</div>
+    </div>
+    <p class="apps">GoodNotes · Notability · Noteshelf · Samsung Notes · Xodo · Adobe Acrobat</p>
+  </div>
+</section>
+
+<section id="duvidas" style="padding-top:20px">
+  <div class="wrap rv faq">
+    <div class="hd"><span class="kick">dúvidas</span><h2>perguntas <span class="sc">frequentes</span></h2></div>
+    <details><summary>preciso de um tablet?</summary><p>os planners foram feitos para tablet com caneta (iPad ou Android). dá para abrir no celular e no computador para consultar, mas a experiência completa é no tablet. se preferir papel, use a versão para imprimir.</p></details>
+    <details><summary>como recebo?</summary><p>assim que o pagamento é aprovado, o acesso chega no seu e-mail. no pix isso leva poucos minutos.</p></details>
+    <details><summary>qual app eu uso?</summary><p>qualquer app que abre PDF e deixa escrever por cima: GoodNotes, Notability, Noteshelf, Samsung Notes, Xodo ou Adobe Acrobat. os hiperlinks funcionam em todos eles.</p></details>
+    <details><summary>como deixo um atalho na tela inicial?</summary><ol><li>no iPad, abra o planner no GoodNotes e marque como favorito para abrir com um toque.</li><li>no Android, segure o arquivo no Xodo ou no Samsung Notes e toque em "adicionar à tela inicial".</li><li>o guia que vem junto mostra o passo a passo com imagens.</li></ol></details>
+    <details><summary>as somas das planilhas financeiras funcionam em qualquer app?</summary><p>os totais automáticos funcionam no Adobe Acrobat Reader (grátis). nos outros apps você escreve à mão, como num planner de papel.</p></details>
+    <details><summary>posso imprimir?</summary><p>pode. a versão para imprimir vem junto e você imprime só as páginas que quiser.</p></details>
+    <details><summary>e se eu não gostar?</summary><p>você tem 7 dias de garantia. é só pedir o reembolso e devolvemos 100% do valor.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap rv">
+    <div class="nos">
+      <h3>sentiu que <span class="sc">faltou algo?</span></h3>
+      <p>conta pra gente. os planners são feitos ouvindo quem usa, e a sua ideia pode entrar na próxima atualização, que você recebe sem pagar nada a mais.</p>
+      <a href="https://wa.me/5588997910423?text=Oi!%20Senti%20falta%20de%20algo%20no%20Soft%20Life%3A%20" target="_blank" rel="noopener" data-t="faltou algo whatsapp">nos conta pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/softlife-horizontal-rose.svg" alt="Soft Life">
+  <p>não é sobre fazer mais. é sobre fazer com leveza.</p>
+  <p class="pay">pix · cartão em até 12x · compra segura pela Cakto</p>
+  <p style="margin-top:8px">produtos digitais. imagens ilustrativas.</p>
+</footer>
+
+<div class="fix" id="fix"><a class="btn" href="https://pay.cakto.com.br/x4n7287_1408248" data-ck data-t="cta fixo">planner 2027 por R$ 47</a></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+  <div class="bk" data-close></div>
+  <div class="pn">
+    <div class="grab"></div><button class="x" data-close aria-label="fechar">×</button>
+    <div class="gal" data-gal><span class="badge" id="sh-b"></span><div class="sl" id="sh-g"></div><div class="dots"></div></div>
+    <span class="kick" id="sh-k" style="margin-top:18px;display:block"></span>
+    <h3 id="sh-t" style="margin-top:6px"></h3>
+    <div class="price" id="sh-p"></div>
+    <div class="parc" id="sh-i"></div>
+    <p class="txt" id="sh-d"></p>
+    <ul class="ul" id="sh-l"></ul>
+    <div class="buy"><a class="btn full" id="sh-c" href="#" data-ck>comprar agora</a></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var P={
+    planner:{n:'Soft Life Planner 2027',k:'o mais completo',b:'lançamento',p:47,de:67,ck:'https://pay.cakto.com.br/x4n7287_1408248',
+      img:['p-planner','nv-1-tudo','nv-2-beauty','nv-3-signo','nv-9-trilha','nv-10-livrinhos','nv-4-dicas','nv-5-autocuidado','nv-6-habitos','nv-7-capas','pg-dia','pg-beleza','pg-filmes','m-aberto-mesa'],
+      d:'o planner digital para tablet que organiza o seu ano inteiro: do calendário anual até a página de cada dia, com hiperlinks em tudo para você navegar com um toque.',
+      l:['1.330 páginas datadas de janeiro a dezembro de 2027, com 4 opções de capa','6 estilos: romântica, clean girl, wellness, sonhadora, ceo e aconchego','365 páginas diárias com dica do dia (filme, série, make, skincare, autocuidado)','minha rotina de beleza: semana de cuidados, skincare do mês, agenda de salão, produtos e validades, wishlist, gastos, makes e looks favoritos, minhas cores e foto da pele','meu glow up: 8 áreas (pele, cabelo e unhas, corpo, alimentação, mente, estilo, rotina e autoestima) com metas, checklist e hábitos, antes e depois, mês a mês e afirmações','meus livrinhos: 24 páginas com capa do livro, progresso de leitura, frases e 5 estrelinhas','clube das garotas: filmes e séries por clima, doramas, livros, ideias de date e de fim de semana','metas SMART, plano de ação, foco do mês, manifestação, vision board e 27 para 2027','habit tracker, hábitos em roda, água e sono, humor e sono do ano','autocuidado, rotina, spa em casa, kit dia ruim, saúde, ciclo, treinos, receitas, estudos e viagens','planner 2026 de presente e versão para imprimir']},
+    biblioteca:{n:'Biblioteca Digital Soft Life 2027',k:'leve tudo com 53% off',b:'tudo',p:97,de:207.8,ck:'https://pay.cakto.com.br/bqxdk96_1408569',img:['p-biblioteca','p-planner','p-study','p-medicina','p-direito','p-psicologia','p-creator','p-financeiro','p-stickers'],
+      d:'a coleção inteira de 2027 em uma compra só: o planner, os cadernos de estudo, o creator, as planilhas financeiras e as figurinhas. Separado sairia R$ 207,80.',
+      l:['Soft Life Planner 2027 (6 estilos, 1.330 páginas)','Soft Life Study 2027 (20 matérias)','Study Medicina, Direito e Psicologia','Soft Life Creator','Planilhas Financeiras 2027','Pacote de Figurinhas (129)','acesso imediato no seu e-mail']},
+    financeiro:{n:'Planilhas Financeiras 2027',k:'o seu dinheiro com leveza',b:'novo',p:19.9,ck:'https://pay.cakto.com.br/9w4pvrv_1408568',img:['p-financeiro','pg-fin-anual','pg-orcamento','pg-financas','pg-cofrinho'],
+      d:'planilhas digitais no mesmo estilo do seu planner, com somas automáticas no Acrobat Reader: o mês inteiro organizado e o ano em um resumo.',
+      l:['visão anual que se soma sozinha','orçamento 50/30/20','12 meses: entradas, contas fixas, variáveis e cartão','contas do ano e assinaturas','desafio 52 semanas (R$ 6.890 guardados)','reserva de emergência e compras planejadas','6 estilos']},
+    study:{n:'Soft Life Study 2027',k:'para estudar com leveza',b:'novo',p:27.9,ck:'https://pay.cakto.com.br/cmbn7pv_1408249',img:['p-study'],
+      d:'o caderno digital de estudos da coleção: 20 matérias com abas, provas, notas, rotina de estudo e revisão, tudo com hiperlinks e nos 6 estilos.',
+      l:['caderno de 20 matérias com abas clicáveis','calendário de provas, horário de aulas, notas e médias','plano semanal, pomodoro e horas estudadas','flashcards, revisão espaçada, fichamento e redação ENEM','6 estilos, 289 páginas']},
+    medicina:{n:'Soft Life Study Medicina',k:'para quem cursa medicina',b:'novo',p:27,ck:'https://pay.cakto.com.br/x8t3xvz_1408250',img:['p-medicina'],
+      d:'o caderno digital de quem faz medicina: as matérias do curso com abas, provas e notas, e as páginas que a faculdade pede, de casos clínicos a questões de residência.',
+      l:['16 matérias do curso com abas clicáveis','fichas de doença e de fármaco','casos clínicos e pranchas de anatomia','controle de plantões e questões de residência','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
+    direito:{n:'Soft Life Study Direito',k:'para quem cursa direito',b:'novo',p:27,ck:'https://pay.cakto.com.br/364oqbv_1408417',img:['p-direito'],
+      d:'o caderno digital de quem faz direito: as matérias do curso com abas, provas e notas, e as páginas que a faculdade pede, da lei seca ao cronograma da OAB.',
+      l:['16 matérias do curso com abas clicáveis','lei seca e jurisprudência','quadros comparativos e questões','cronograma OAB, prazos e estágio','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
+    psicologia:{n:'Soft Life Study Psicologia',k:'para quem cursa psicologia',b:'novo',p:27,ck:'https://pay.cakto.com.br/38yn47z_1408418',img:['p-psicologia'],
+      d:'o caderno digital de quem faz psicologia: as matérias do curso com abas, provas e notas, e as páginas que a faculdade pede, dos autores ao diário de estágio.',
+      l:['16 matérias do curso com abas clicáveis','fichas de autor e de transtorno','estágio, supervisão e horas de estágio','diário reflexivo e fichamento de artigos','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
+    stickers:{n:'Pacote de Figurinhas',k:'129 figurinhas para decorar o planner',b:'R$ 5',p:5,ck:'https://pay.cakto.com.br/9as5z85_1408448',img:['p-stickers'],
+      d:'129 figurinhas digitais com fundo transparente para decorar o seu planner: laços, flores, corações, washi tapes, post-its, etiquetas, meses, dias da semana e humores, nas cores dos 6 estilos.',
+      l:['129 figurinhas em PNG com fundo transparente','laços, flores, corações, estrelas e nuvens','washi tapes, post-its e etiquetas de tarefa','meses do ano, dias da semana e humores','folhas em PDF para imprimir, se quiser','funciona no GoodNotes, Samsung Notes, Noteful e outros']},
+    creator:{n:'Soft Life Creator',k:'para criadoras de conteúdo',b:'novo',p:27,ck:'https://pay.cakto.com.br/37xb9ft_1408251',img:['p-creator'],
+      d:'o planner para quem cria conteúdo: perfil, pilares, banco de ideias e ganchos, roteiros, dia de gravação, métricas, publis e preços, tudo em um lugar bonito.',
+      l:['calendário e semana de posts de cada mês','banco de ideias, ganchos e roteiros de Reels e stories','dia de gravação, tendências e áudios','métricas, parcerias, mídia kit e meus preços','6 estilos, 81 páginas']}
+  };
+  var SOON=[];
+  function brl(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(',00','')}
+  function parc(v){return 'ou 12x de '+brl(v*1.0/12*1.16).replace('R$ ','R$ ')+' no cartão'}
+  // grade
+  var g=document.getElementById('grid'),h='';
+  for(var k in P){var x=P[k];h+='<button class="card" data-p="'+k+'" data-t="card '+k+'"><div class="im"><span class="badge'+(k=='planner'?' g':'')+'">'+x.b+'</span><img src="img/'+x.img[0]+'.webp" alt="'+x.n+'" loading="lazy"></div><div class="bd"><h4>'+x.n+'</h4><div class="d">'+x.k+'</div><div class="p"><b>'+brl(x.p)+'</b>'+(x.de?'<s>'+brl(x.de)+'</s>':'')+'</div><div class="add">ver produto</div></div></button>'}
+  SOON.forEach(function(x){h+='<div class="card soon"><div class="im"><span class="badge">em breve</span><img src="img/'+x.img+'.webp" alt="" loading="lazy"></div><div class="bd"><h4>'+x.n+'</h4><div class="d">'+x.d+'</div><div class="add">em breve</div></div></div>'});
+  g.innerHTML=h;
+
+  // galerias com pontinhos
+  function gal(el){var sl=el.querySelector('.sl'),dt=el.querySelector('.dots'),n=sl.children.length;dt.innerHTML=n>1?new Array(n+1).join('<i></i>'):'';var ds=dt.children;if(ds[0])ds[0].className='on';
+    sl.onscroll=function(){var i=Math.round(sl.scrollLeft/sl.clientWidth);for(var j=0;j<ds.length;j++)ds[j].className=j==i?'on':''}}
+  document.querySelectorAll('[data-gal]').forEach(gal);
+
+  // página do produto
+  var sh=document.getElementById('sheet');
+  function open(k){var x=P[k];if(!x)return;
+    document.getElementById('sh-t').textContent=x.n;document.getElementById('sh-k').textContent=x.k;document.getElementById('sh-b').textContent=x.b;
+    document.getElementById('sh-p').innerHTML='<b>'+brl(x.p)+'</b>'+(x.de?'<s>'+brl(x.de)+'</s><em>preço de lançamento</em>':'');
+    document.getElementById('sh-i').textContent='pix ou cartão · acesso imediato no e-mail';
+    document.getElementById('sh-d').textContent=x.d;
+    document.getElementById('sh-l').innerHTML=x.l.map(function(s){return '<li>'+s+'</li>'}).join('');
+    document.getElementById('sh-g').innerHTML=x.img.map(function(s){return '<img src="img/'+s+'.webp" alt="">'}).join('');
+    var c=document.getElementById('sh-c');c.href=x.ck;c.setAttribute('data-t','produto comprar '+k);c.textContent='comprar · '+brl(x.p);if(window.SL)SL.wire(sh);
+    gal(sh.querySelector('[data-gal]'));sh.querySelector('.sl').scrollLeft=0;
+    sh.classList.add('on');requestAnimationFrame(function(){sh.classList.add('in')});document.body.style.overflow='hidden';
+    if(window.SL)SL.fb('track','ViewContent',{value:x.p,currency:'BRL',content_ids:[k],content_type:'product',content_name:x.n});
+  }
+  function close(){sh.classList.remove('in');document.body.style.overflow='';setTimeout(function(){sh.classList.remove('on')},350)}
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-p]');if(t&&P[t.getAttribute('data-p')]&&!t.closest('#dtabs')){e.preventDefault();open(t.getAttribute('data-p'))}if(e.target.closest('[data-close]'))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+
+  // avisos girando
+  var an=document.querySelectorAll('.ann div'),ai=0;setInterval(function(){an[ai].classList.remove('on');ai=(ai+1)%an.length;an[ai].classList.add('on')},3500);
+
+  // contagem do preço de lançamento: 10/12/2026 23:59 (Brasília)
+  var END=new Date('2026-12-10T23:59:59-03:00').getTime();
+  function p2(n){return n<10?'0'+n:n}
+  function tick(){var s=Math.max(0,Math.floor((END-Date.now())/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;document.getElementById('cd').textContent=(d?d+'d ':'')+p2(h)+':'+p2(m)+':'+p2(x)}
+  tick();setInterval(tick,1000);
+
+  // demo
+  var C={capa:'a capa do estilo que você escolher, com o seu ano.',indice:'o índice leva você a qualquer parte do planner com um toque.',janeiro:'cada mês tem o calendário e os atalhos para as semanas e os dias.',metas:'metas do mês por área da vida, com intenção e próximos passos.',habitos:'hábitos em roda: pinte um raio por dia e veja o mês tomar forma.',beleza:'minha rotina de beleza: tudo o que você faz para se cuidar, da semana de skincare à agenda do salão.',looks:'minhas makes favoritas: cole a foto e anote os produtos para repetir igualzinho.',skin:'agenda de cuidados: anote quando fez unhas, sobrancelha, cabelo e cia. e saiba a hora de marcar de novo.',filmes:'o clube das garotas: filmes, séries e doramas para cada clima.',tracker:'habit tracker do mês: 16 hábitos, um quadradinho por dia.',humor:'humor do ano: pinte um quadradinho por dia e veja o seu ano em cores.',trilha:'meu glow up: escolha as áreas que quer cuidar e acompanhe metas, checklist e hábitos de cada uma.',livros:'meus livrinhos: uma página por livro para colar a capa, marcar quanto já leu e pintar as estrelinhas.',glow:'glow up de 30 dias: uma tarefinha por dia para riscar.',autocuidado:'autocuidado pelo tempo que você tem: 5 minutos, 15 minutos, 1 hora ou um dia inteiro.',capas:'4 capas de caderno para escolher: linho, couro, algodão e etiqueta.',semana:'a semana inteira de uma vez, com os dias clicáveis.',dia:'agenda, prioridades, tarefas, água, humor, refeições e uma dica nova por dia (são 365).',diario:'uma página de diário para cada dia do ano.',reflexao:'no fim do mês, um espaço para olhar o que funcionou.'};
+  var img=document.getElementById('dimg'),cap=document.getElementById('dcap');
+  document.getElementById('dtabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+    img.style.opacity=0;setTimeout(function(){img.onload=function(){img.style.opacity=1};img.src='img/pg-'+b.dataset.p+'.webp'},160);
+    cap.textContent=C[b.dataset.p];if(window.SL)SL.fb('trackCustom','Demo',{pagina:b.dataset.p})});
+  setTimeout(function(){Object.keys(C).forEach(function(k){new Image().src='img/pg-'+k+'.webp'})},2500);
+
+  // aparecer ao rolar + cta fixo
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var fix=document.getElementById('fix'),pl=document.getElementById('planner');
+  function f(){var r=pl.getBoundingClientRect();fix.classList.toggle('on',r.bottom<0&&!sh.classList.contains('on'))}
+  addEventListener('scroll',f,{passive:true});f();
+  if(window.SL)SL.watchOffer(pl);
+})();
+</script>
+<script>
+(function(){var st='rose',pg='capa',img=document.getElementById('stimg');if(!img)return;
+function show(){img.style.opacity=.3;var n=new Image();n.onload=function(){img.src=n.src;img.style.opacity=1};n.src='img/st-'+st+'-'+pg+'.webp';
+document.querySelectorAll('.stt img').forEach(function(t){t.src='img/st-'+st+'-'+t.parentNode.dataset.pg+'.webp'})}
+document.querySelectorAll('.stc').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.stc').forEach(function(x){x.classList.remove('on')});b.classList.add('on');st=b.dataset.st;
+document.getElementById('stmood').textContent=b.textContent.trim()+': '+b.dataset.mood;img.alt='página do planner no estilo '+b.textContent.trim();show()})});
+document.querySelectorAll('.stt').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.stt').forEach(function(x){x.classList.remove('on')});b.classList.add('on');pg=b.dataset.pg;show()})});
+['creme','salvia','lavanda','noite','terracota'].forEach(function(e){setTimeout(function(){(new Image()).src='img/st-'+e+'-capa.webp'},2500)});
+})();
+</script>
+<script>
+(function(){var l=document.getElementById('lbx'),i=document.getElementById('lbxi');if(!l)return;
+document.querySelectorAll('.mdt').forEach(function(b){b.addEventListener('click',function(){i.src=b.dataset.src;l.classList.add('on')})});
+l.addEventListener('click',function(e){if(e.target!==i)l.classList.remove('on')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')l.classList.remove('on')});})();
+</script>
+</body>
+</html>
