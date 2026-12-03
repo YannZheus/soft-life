@@ -213,6 +213,27 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
 .stt.on img{border-color:var(--ink);opacity:1}
 .stt span{display:block;margin-top:4px;line-height:1.2}
 @media (max-width:560px){.stthumbs{justify-content:flex-start}}
+.mds{display:flex;flex-direction:column;gap:10px;max-width:760px;margin:0 auto}
+.md{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;padding:0!important;margin:0!important}
+.md summary{padding-right:44px!important;position:relative}
+.md summary::after{right:18px!important;top:50%!important;margin-top:-14px}
+.md summary{list-style:none;display:flex;align-items:center;gap:14px;padding:16px 18px;cursor:pointer}
+.md summary::-webkit-details-marker{display:none}
+.mdn{font-family:'Playfair Display',serif;font-size:24px;color:var(--gold);min-width:32px}
+.mdh{flex:1;display:flex;flex-direction:column;gap:3px}
+.mdh b{font-weight:600;font-size:16px}
+.mdh small{font-size:12.5px;line-height:1.4;opacity:.75}
+.mdi{font-size:24px;line-height:1;color:var(--gold);transition:transform .25s}
+.md[open] .mdi{transform:rotate(45deg)}
+.mdr{display:flex;gap:10px;overflow-x:auto;padding:0 18px 18px;scrollbar-width:none}
+.mdr::-webkit-scrollbar{display:none}
+.mdt{flex:none;width:130px;border:0;padding:0;background:none;cursor:zoom-in}
+.mdt img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;box-shadow:0 8px 18px -10px #3a1f2466}
+@media (min-width:860px){.mdt{width:150px}}
+.lbx{position:fixed;inset:0;background:rgba(30,18,20,.86);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
+.lbx.on{display:flex}
+.lbx img{max-width:100%;max-height:90vh;border-radius:12px}
+.lbx button{position:absolute;top:14px;right:18px;background:#fff;border:0;border-radius:50%;width:40px;height:40px;font-size:24px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -227,7 +248,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   <div class="wrap">
     <a href="#colecao" class="ic" aria-label="ver a coleção"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
     <a href="#" aria-label="Soft Life, início"><img class="logo" src="img/softlife-horizontal-rose.svg" alt="Soft Life"></a>
-    <nav><a href="#novidades">novidades</a><a href="#colecao">coleção</a><a href="#demo">por dentro</a><a href="#estilos">estilos</a><a href="#duvidas">dúvidas</a></nav>
+    <nav><a href="#novidades">novidades</a><a href="#modulos">módulos</a><a href="#colecao">coleção</a><a href="#demo">por dentro</a><a href="#estilos">estilos</a><a href="#duvidas">dúvidas</a></nav>
     <a href="#colecao" class="ic" aria-label="sacola" data-t="topo sacola"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
   </div>
 </header>
@@ -278,6 +299,23 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
     <p class="nvh">arraste para o lado ⟶</p>
   </div>
 </section>
+
+<section id="modulos" style="padding-top:10px;padding-bottom:10px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">por módulos</span><h2>tudo <span class="sc">organizadinho</span></h2><p>o planner é dividido em 8 módulos. toque em cada um para ver as páginas.</p></div>
+    <div class="mds">
+    <details class="md" open data-t="modulo planejamento"><summary><span class="mdn">01</span><span class="mdh"><b>Planejamento do ano</b><small>calendário, datas, metas, metas SMART, plano de ação, vision board, palavra do ano, roda da vida, 27 para 2027 e listas de desejos</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-ano.webp"><img src="img/md-ano.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-metas.webp"><img src="img/md-metas.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-smart.webp"><img src="img/md-smart.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-visao.webp"><img src="img/md-visao.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-roda.webp"><img src="img/md-roda.webp" alt="página de planejamento do ano" loading="lazy"></button><button class="mdt" data-src="img/md-lista27.webp"><img src="img/md-lista27.webp" alt="página de planejamento do ano" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo agenda"><summary><span class="mdn">02</span><span class="mdh"><b>Agenda: mês, semana e dia</b><small>12 meses, 4 layouts de semana, 365 dias com dica do dia e 365 páginas de diário, tudo clicável</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-m01.webp"><img src="img/md-m01.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-w01.webp"><img src="img/md-w01.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-w01c.webp"><img src="img/md-w01c.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-d0101.webp"><img src="img/md-d0101.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-j0101.webp"><img src="img/md-j0101.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button><button class="mdt" data-src="img/md-mr01.webp"><img src="img/md-mr01.webp" alt="página de agenda: mês, semana e dia" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo habitos"><summary><span class="mdn">03</span><span class="mdh"><b>Hábitos e trackers</b><small>habit tracker do mês, hábitos em roda, água e sono, humor do ano, sono do ano e hábitos do ano</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-hg01.webp"><img src="img/md-hg01.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-mh01.webp"><img src="img/md-mh01.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-as01.webp"><img src="img/md-as01.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-humorano.webp"><img src="img/md-humorano.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-habitano.webp"><img src="img/md-habitano.webp" alt="página de hábitos e trackers" loading="lazy"></button><button class="mdt" data-src="img/md-fo01.webp"><img src="img/md-fo01.webp" alt="página de hábitos e trackers" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo glowup"><summary><span class="mdn">04</span><span class="mdh"><b>Meu glow up</b><small>8 áreas (pele, cabelo e unhas, corpo, alimentação, mente, estilo, rotina e autoestima) com metas, checklist e hábitos, antes e depois e mês a mês</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-tg.webp"><img src="img/md-tg.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg1.webp"><img src="img/md-tg1.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg-partida.webp"><img src="img/md-tg-partida.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg-progresso.webp"><img src="img/md-tg-progresso.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-tg-chegada.webp"><img src="img/md-tg-chegada.webp" alt="página de meu glow up" loading="lazy"></button><button class="mdt" data-src="img/md-bz-glow.webp"><img src="img/md-bz-glow.webp" alt="página de meu glow up" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo beleza"><summary><span class="mdn">05</span><span class="mdh"><b>Minha rotina de beleza</b><small>semana de beleza, skincare do mês, agenda de cuidados, cabelo, unhas, produtos e validades, wishlist, gastos, makes, looks, minhas cores e foto da pele</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-beleza.webp"><img src="img/md-beleza.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-semana.webp"><img src="img/md-bz-semana.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-agenda.webp"><img src="img/md-bz-agenda.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-makes.webp"><img src="img/md-bz-makes.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-cores.webp"><img src="img/md-bz-cores.webp" alt="página de minha rotina de beleza" loading="lazy"></button><button class="mdt" data-src="img/md-bz-fotos.webp"><img src="img/md-bz-fotos.webp" alt="página de minha rotina de beleza" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo autocuidado"><summary><span class="mdn">06</span><span class="mdh"><b>Autocuidado e saúde</b><small>autocuidado do mês, rotina, autocuidado rápido, spa em casa, kit dia ruim, saúde, medidas, ciclo, treinos e alimentação</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-bemestar.webp"><img src="img/md-bemestar.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-ac01.webp"><img src="img/md-ac01.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-spa.webp"><img src="img/md-spa.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-diaruim.webp"><img src="img/md-diaruim.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-saude.webp"><img src="img/md-saude.webp" alt="página de autocuidado e saúde" loading="lazy"></button><button class="mdt" data-src="img/md-fitness.webp"><img src="img/md-fitness.webp" alt="página de autocuidado e saúde" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo livrinhos"><summary><span class="mdn">07</span><span class="mdh"><b>Meus livrinhos e clube das garotas</b><small>24 páginas de livro com capa, progresso e estrelinhas, filmes e séries por clima, livros, dates, noite das garotas e playlists</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-biblioteca.webp"><img src="img/md-biblioteca.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-fl1.webp"><img src="img/md-fl1.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dicas.webp"><img src="img/md-dicas.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dc-filmes.webp"><img src="img/md-dc-filmes.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dc-series.webp"><img src="img/md-dc-series.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button><button class="mdt" data-src="img/md-dc-date.webp"><img src="img/md-dc-date.webp" alt="página de meus livrinhos e clube das garotas" loading="lazy"></button></div></details>
+    <details class="md" data-t="modulo vida"><summary><span class="mdn">08</span><span class="mdh"><b>Estudos, projetos, viagens e receitas</b><small>estudos, disciplinas, projetos, 8 viagens, 12 receitas, lista de compras, notas e modelos de página</small></span></summary><div class="mdr"><button class="mdt" data-src="img/md-estudos.webp"><img src="img/md-estudos.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-projetos.webp"><img src="img/md-projetos.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-viagens.webp"><img src="img/md-viagens.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-vg1.webp"><img src="img/md-vg1.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-receitas.webp"><img src="img/md-receitas.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button><button class="mdt" data-src="img/md-notas.webp"><img src="img/md-notas.webp" alt="página de estudos, projetos, viagens e receitas" loading="lazy"></button></div></details>
+    </div>
+  </div>
+</section>
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="página ampliada"><img id="lbxi" alt=""><button aria-label="fechar" id="lbxc">×</button></div>
 
 <section id="planner" style="padding-top:20px">
   <div class="wrap feat rv">
@@ -551,6 +589,12 @@ document.getElementById('stmood').textContent=b.textContent.trim()+': '+b.datase
 document.querySelectorAll('.stt').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.stt').forEach(function(x){x.classList.remove('on')});b.classList.add('on');pg=b.dataset.pg;show()})});
 ['creme','salvia','lavanda','noite','terracota'].forEach(function(e){setTimeout(function(){(new Image()).src='img/st-'+e+'-capa.webp'},2500)});
 })();
+</script>
+<script>
+(function(){var l=document.getElementById('lbx'),i=document.getElementById('lbxi');if(!l)return;
+document.querySelectorAll('.mdt').forEach(function(b){b.addEventListener('click',function(){i.src=b.dataset.src;l.classList.add('on')})});
+l.addEventListener('click',function(e){if(e.target!==i)l.classList.remove('on')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')l.classList.remove('on')});})();
 </script>
 </body>
 </html>
