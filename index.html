@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Soft Life · planners digitais com leveza</title>
+<meta name="description" content="Soft Life: planners digitais para tablet com hiperlinks, 6 estilos e versão para imprimir. Planner 2027, Study, Profissão e Creator.">
+<meta property="og:title" content="Soft Life · planners digitais">
+<meta property="og:description" content="não é sobre fazer mais. é sobre fazer com leveza.">
+<meta property="og:image" content="img/p-planner.webp">
+<meta name="theme-color" content="#fbf5f3">
+<link rel="icon" href="img/softlife-laco-rose.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cormorant:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="assets/track.js"></script>
+<style>
+:root{--bg:#fbf5f3;--rose:#f3e1dd;--rose2:#e8c9c3;--ink:#5b3a3f;--ink2:#8a6469;--acc:#b97f87;--gold:#b08a52;--card:#fffaf8;--line:#efdfdb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:"Bodoni Moda",serif;font-weight:400;line-height:1.12}
+.sc{font-family:"Pinyon Script",cursive;font-weight:400;color:var(--acc);letter-spacing:0}
+.kick{display:block;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.hd{text-align:center;margin-bottom:26px}
+.hd h2{font-size:30px;margin-top:8px}.hd h2 .sc{font-size:1.3em}
+.hd p{font-family:Cormorant,serif;font-style:italic;font-size:19px;color:var(--ink2);margin-top:4px}
+section{padding:56px 0}
+
+/* faixa de avisos */
+.ann{background:var(--ink);color:#fbeee9;font-size:12.5px;letter-spacing:.05em;text-align:center;height:34px;overflow:hidden;position:relative}
+.ann div{position:absolute;inset:0;line-height:34px;white-space:nowrap;opacity:0;transition:opacity .6s;padding:0 12px}
+.ann div.on{opacity:1}.ann b{color:#f5d6a6;font-weight:500}
+
+/* topo */
+header.top{position:sticky;top:0;z-index:50;background:#fbf5f3ee;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.top .logo{height:34px}
+.top nav{display:flex;gap:4px}
+.top nav a{font-size:13px;text-decoration:none;padding:6px 10px;border-radius:99px;color:var(--ink2)}
+.ic{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;position:relative}
+.ic svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.4}
+@media (max-width:720px){.top nav{display:none}}
+
+/* hero com vídeo */
+.hero{position:relative;overflow:hidden;background:#e9d3ce}
+.hero video,.hero .poster{width:100%;height:min(100svh - 92px,820px);object-fit:cover}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,#00000000 40%,#3a1f2499 100%);display:flex;align-items:flex-end}
+.hero .ov .wrap{width:100%;padding-bottom:34px;color:#fff}
+.hero h1{font-size:40px;max-width:520px}.hero h1 .sc{color:#f8dcd6;font-size:1.25em}
+.hero p{font-family:Cormorant,serif;font-style:italic;font-size:21px;opacity:.95;margin:6px 0 18px;max-width:440px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:99px;padding:15px 26px;font:500 15px Jost,sans-serif;letter-spacing:.05em;position:relative;overflow:hidden;box-shadow:0 14px 30px -16px #3a1f24}
+.btn.lt{background:#fff;color:var(--ink)}
+.btn.full{display:flex;width:100%}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff45 50%,transparent 65%);transform:translateX(-100%);animation:sh 3.4s infinite}
+@keyframes sh{60%,100%{transform:translateX(100%)}}
+
+/* selos */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+.trust div{text-align:center;font-size:12px;color:var(--ink2);line-height:1.3}
+.trust i{display:block;font-style:normal;font-size:20px;margin-bottom:4px}
+
+/* categorias */
+.cats{display:flex;gap:16px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none;justify-content:center}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;text-align:center;text-decoration:none;font-size:13px;width:82px}
+.cats img{width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto 6px;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--rose2)}
+@media (max-width:560px){.cats{justify-content:flex-start}}
+
+/* destaque */
+.feat{display:grid;gap:22px;align-items:center}
+@media (min-width:860px){.feat{grid-template-columns:1.1fr 1fr}}
+.gal{position:relative}
+.gal .sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:22px;scrollbar-width:none}
+.gal .sl::-webkit-scrollbar{display:none}
+.gal .sl img{flex:none;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rose2)}.dots i.on{background:var(--ink);width:18px;border-radius:9px;transition:width .3s}
+.badge{position:absolute;top:14px;left:14px;background:#fff;color:var(--ink);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border-radius:99px;font-weight:500;z-index:2}
+.badge.g{background:var(--gold);color:#fff}
+.info h3{font-size:30px}
+.stars{color:var(--gold);font-size:13px;letter-spacing:.1em}
+.price{display:flex;align-items:baseline;gap:10px;margin:10px 0 2px}
+.price b{font-family:"Bodoni Moda",serif;font-weight:400;font-size:38px}
+.price s{color:var(--ink2);font-size:16px}
+.price em{font-style:normal;background:var(--rose);font-size:12px;padding:3px 9px;border-radius:99px;font-weight:500}
+.parc{font-size:13.5px;color:var(--ink2);margin-bottom:14px}
+.ul{list-style:none;display:grid;gap:7px;margin:14px 0 18px;font-size:15px}
+.ul li::before{content:"✓";color:var(--gold);margin-right:9px;font-weight:500}
+.sw{display:flex;gap:8px;margin:10px 0 4px}
+.sw i{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.swl{font-size:12.5px;color:var(--ink2)}
+.cd{display:flex;gap:8px;margin:0 0 16px;align-items:center;font-size:12.5px;color:var(--ink2)}
+.cd b{background:var(--rose);border-radius:8px;padding:4px 8px;font-family:"Bodoni Moda",serif;font-weight:400;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* grade de produtos */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media (min-width:860px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;text-align:left;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-3px);box-shadow:0 24px 40px -30px #5b3a3f}
+.card .im{position:relative}
+.card .im img{width:100%;aspect-ratio:1;object-fit:cover}
+.card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.card h4{font-family:"Bodoni Moda",serif;font-weight:400;font-size:16.5px;line-height:1.2}
+.card .d{font-size:12.5px;color:var(--ink2);margin:4px 0 8px;line-height:1.35}
+.card .p{margin-top:auto;font-size:15px}.card .p b{font-weight:500}.card .p s{color:var(--ink2);font-size:12.5px;margin-left:4px}
+.card .add{margin-top:10px;border:1px solid var(--ink);border-radius:99px;padding:9px;font-size:13px;font-weight:500;text-align:center}
+.card.soon{opacity:.75}.card.soon .add{border-style:dashed;border-color:var(--ink2);color:var(--ink2)}
+
+/* demo */
+.demo{background:linear-gradient(180deg,var(--bg),#f6e7e3)}
+.tab{background:#2b2124;border-radius:28px;padding:13px;box-shadow:0 34px 60px -28px #3a242899;max-width:420px;margin:0 auto}
+.tab .scr{border-radius:14px;overflow:hidden;background:#fff;aspect-ratio:3/4;position:relative}
+.tab .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:18px 2px 6px;scrollbar-width:none;max-width:560px;margin:0 auto}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;font-size:13.5px}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cap{text-align:center;font-size:14px;color:var(--ink2);min-height:44px;margin-top:8px}
+
+/* estilos */
+.est{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:640px;margin:0 auto}
+@media (min-width:860px){.est{grid-template-columns:repeat(6,1fr);max-width:none}}
+.est figure{text-align:center}
+.est img{border-radius:8px 14px 14px 8px;box-shadow:0 16px 26px -16px #5b3a3f99;aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s}
+.est figure:hover img{transform:translateY(-4px) rotate(-1deg)}
+.est figcaption{font-family:Cormorant,serif;font-style:italic;font-size:17px;margin-top:8px}
+
+/* lifestyle mosaico */
+.mos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:860px){.mos{grid-template-columns:repeat(4,1fr)}}
+.mos img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.mos .w{grid-column:span 2;aspect-ratio:auto;height:100%}
+
+/* sobre / manifesto */
+.man{text-align:center;max-width:620px;margin:0 auto}
+.man img{width:58px;margin:0 auto 12px}
+.man p{font-family:Cormorant,serif;font-size:23px;line-height:1.45}
+.man p em{color:var(--acc)}
+
+/* passos */
+.steps{counter-reset:s;display:grid;gap:12px;max-width:620px;margin:0 auto}
+@media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr);max-width:none}}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px 16px 62px;position:relative;font-size:15px}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--rose);font-family:"Bodoni Moda",serif;display:grid;place-items:center}
+.apps{text-align:center;font-size:13px;color:var(--ink2);margin-top:16px}
+
+/* faq */
+.faq{max-width:680px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 18px;margin-bottom:10px}
+summary{list-style:none;cursor:pointer;padding:16px 26px 16px 0;position:relative;font-weight:400;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--acc);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p,details ol{padding:0 0 16px;font-size:14.5px;color:var(--ink2)}
+details ol{padding-left:20px}
+
+.nos{text-align:center;background:var(--ink);color:#fbeee9;border-radius:26px;padding:34px 22px;max-width:680px;margin:0 auto}
+.nos h3{font-size:27px;margin-bottom:8px}.nos h3 .sc{color:#f5d6a6;font-size:1.25em}
+.nos p{font-size:15px;opacity:.9;margin-bottom:18px}
+.nos a{display:inline-block;background:#fbeee9;color:var(--ink);border-radius:99px;padding:12px 22px;text-decoration:none;font-weight:500;font-size:14.5px}
+
+footer{text-align:center;font-size:12.5px;color:var(--ink2);padding:44px 20px 110px;border-top:1px solid var(--line);margin-top:20px}
+footer img{width:130px;margin:0 auto 12px}
+footer .pay{margin-top:12px;letter-spacing:.08em}
+
+/* página do produto (folha) */
+.sheet{position:fixed;inset:0;z-index:80;display:none}
+.sheet.on{display:block}
+.sheet .bk{position:absolute;inset:0;background:#2b1a1d80;opacity:0;transition:opacity .3s}
+.sheet.in .bk{opacity:1}
+.sheet .pn{position:absolute;left:0;right:0;bottom:0;max-height:92svh;overflow:auto;background:var(--bg);border-radius:26px 26px 0 0;transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1);padding:10px 18px calc(110px + env(safe-area-inset-bottom))}
+@media (min-width:860px){.sheet .pn{left:auto;top:0;width:520px;max-height:none;border-radius:0;transform:translateX(100%)}}
+.sheet.in .pn{transform:none}
+.grab{width:44px;height:5px;border-radius:9px;background:var(--rose2);margin:4px auto 12px}
+.x{position:absolute;right:14px;top:12px;width:38px;height:38px;border-radius:50%;background:var(--card);font-size:20px;z-index:3}
+.pn .gal .sl img{aspect-ratio:1}
+.pn h3{font-size:27px;margin-top:16px}
+.pn .txt{font-size:15px;color:var(--ink2);margin-top:8px}
+.pn .buy{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(0deg,var(--bg) 75%,transparent)}
+@media (min-width:860px){.pn .buy{left:auto;width:520px}}
+
+/* cta fixo */
+.fix{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(0deg,var(--bg) 70%,transparent);transform:translateY(120%);transition:transform .35s}
+.fix.on{transform:none}
+.fix .btn{max-width:520px;margin:0 auto;display:flex;padding:14px}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.btn::after{animation:none}.rv{opacity:1;transform:none}}
+@media (min-width:860px){.hero h1{font-size:54px}.hd h2{font-size:38px}}
+</style>
+</head>
+<body>
+
+<div class="ann" aria-live="polite">
+  <div class="on">planner 2027 por <b>R$ 47</b> até 10/12</div>
+  <div>acesso imediato · pix ou 12x</div>
+  <div>garantia de 7 dias</div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a href="#colecao" class="ic" aria-label="ver a coleção"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+    <a href="#" aria-label="Soft Life, início"><img class="logo" src="img/softlife-horizontal-rose.svg" alt="Soft Life"></a>
+    <nav><a href="#colecao">coleção</a><a href="#demo">por dentro</a><a href="#estilos">estilos</a><a href="#duvidas">dúvidas</a></nav>
+    <a href="#colecao" class="ic" aria-label="sacola" data-t="topo sacola"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
+  </div>
+</header>
+
+<div class="hero">
+  <video class="poster" src="img/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="planner Soft Life no tablet, páginas passando"></video>
+  <div class="ov"><div class="wrap">
+    <span class="kick" style="color:#f5d6a6">nova coleção 2027</span>
+    <h1>o seu ano, <span class="sc">com leveza</span></h1>
+    <p>planners digitais bonitos, completos e cheios de hiperlinks para organizar a rotina, as metas e o dinheiro.</p>
+    <a class="btn lt" href="#planner" data-t="hero ver planner">conhecer o planner 2027</a>
+  </div></div>
+</div>
+
+<div class="wrap">
+  <div class="trust">
+    <div><i>⚡</i>acesso imediato</div><div><i>💳</i>pix ou 12x</div><div><i>🎀</i>garantia de 7 dias</div><div><i>💬</i>suporte no WhatsApp</div>
+  </div>
+</div>
+
+<section style="padding-top:30px;padding-bottom:20px">
+  <div class="wrap">
+    <div class="cats">
+      <a href="#planner" data-t="cat planner"><img src="img/c-planner.webp" alt="">planner 2027</a>
+      <a href="#colecao" data-p="study" data-t="cat estudos"><img src="img/c-estudos.webp" alt="">estudos</a>
+      <a href="#colecao" data-p="profissao" data-t="cat profissao"><img src="img/c-profissao.webp" alt="">faculdade</a>
+      <a href="#colecao" data-p="creator" data-t="cat creator"><img src="img/c-creator.webp" alt="">creator</a>
+      <a href="#papel" data-t="cat imprimir"><img src="img/c-imprimir.webp" alt="">para imprimir</a>
+    </div>
+  </div>
+</section>
+
+<section id="planner" style="padding-top:20px">
+  <div class="wrap feat rv">
+    <div class="gal" data-gal>
+      <span class="badge g">lançamento</span>
+      <div class="sl">
+        <img src="img/m-tablet-cama.webp" alt="planner no tablet">
+        <img src="img/pg-janeiro.webp" alt="página do mês" loading="lazy">
+        <img src="img/m-mesa.webp" alt="planner no tablet e no celular" loading="lazy">
+        <img src="img/pg-financas.webp" alt="página de finanças" loading="lazy">
+        <img src="img/m-aberto-mesa.webp" alt="planner impresso" loading="lazy">
+      </div>
+      <div class="dots"></div>
+    </div>
+    <div class="info">
+      <span class="kick">o mais completo</span>
+      <h3>Soft Life Planner 2027</h3>
+      <div class="price"><b>R$ 47</b><s>R$ 67</s><em>preço de lançamento</em></div>
+      <div class="parc">ou 12x no cartão · acesso imediato</div>
+      <div class="cd">o preço de lançamento acaba em <b id="cd">--</b></div>
+      <div class="sw" aria-hidden="true"><i style="background:#e6c9c4"></i><i style="background:#ebe4d4"></i><i style="background:#a3af98"></i><i style="background:#d9cbdb"></i><i style="background:#1d2638"></i><i style="background:#d59a7d"></i></div>
+      <div class="swl">6 estilos inclusos: romântica, clean girl, wellness, sonhadora, ceo e aconchego</div>
+      <ul class="ul">
+        <li>1.213 páginas, todas com hiperlinks</li>
+        <li>365 páginas diárias + diário para cada dia</li>
+        <li>metas, hábitos em roda, saúde, leituras e viagens</li>
+        <li>finanças que somam sozinhas</li>
+        <li>planner 2026 de presente + versão para imprimir</li>
+      </ul>
+      <a class="btn full" href="https://pay.cakto.com.br/x4n7287_1408248" data-ck data-t="destaque comprar planner">quero o meu planner</a>
+      <button class="btn full lt" style="margin-top:10px;box-shadow:none;border:1px solid var(--line)" data-p="planner" data-t="destaque detalhes">ver todos os detalhes</button>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">veja por dentro</span><h2>toque e <span class="sc">navegue</span></h2><p>um toque na aba e você já está na página certa.</p></div>
+    <div class="tab"><div class="scr"><img id="dimg" src="img/pg-capa.webp" alt="página do planner"></div></div>
+    <div class="tabs" id="dtabs">
+      <button class="on" data-p="capa">capa</button><button data-p="indice">índice</button><button data-p="janeiro">janeiro</button><button data-p="metas">metas</button><button data-p="habitos">hábitos</button><button data-p="financas">finanças</button><button data-p="semana">semana</button><button data-p="dia">dia</button><button data-p="diario">diário</button><button data-p="reflexao">reflexão</button>
+    </div>
+    <p class="cap" id="dcap">a capa do estilo que você escolher, com o seu ano.</p>
+  </div>
+</section>
+
+<section id="colecao">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">a coleção</span><h2>escolha o <span class="sc">seu</span></h2><p>cada planner pensado para uma parte da sua vida.</p></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="estilos" style="padding-top:20px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">6 estilos</span><h2>um deles é <span class="sc">você</span></h2><p>você recebe todos e troca quando quiser.</p></div>
+    <div class="est">
+      <figure><img src="img/capa-rose.webp" alt="estilo romântica" loading="lazy"><figcaption>romântica</figcaption></figure>
+      <figure><img src="img/capa-creme.webp" alt="estilo clean girl" loading="lazy"><figcaption>clean girl</figcaption></figure>
+      <figure><img src="img/capa-salvia.webp" alt="estilo wellness" loading="lazy"><figcaption>wellness</figcaption></figure>
+      <figure><img src="img/capa-lavanda.webp" alt="estilo sonhadora" loading="lazy"><figcaption>sonhadora</figcaption></figure>
+      <figure><img src="img/capa-noite.webp" alt="estilo ceo" loading="lazy"><figcaption>ceo</figcaption></figure>
+      <figure><img src="img/capa-terracota.webp" alt="estilo aconchego" loading="lazy"><figcaption>aconchego</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="papel" style="padding-top:20px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">no tablet ou no papel</span><h2>do jeito que <span class="sc">você</span> gosta</h2><p>use no tablet com a caneta ou imprima só as páginas que quiser.</p></div>
+    <div class="mos">
+      <img src="img/m-aberto-mesa.webp" alt="planner impresso aberto na mesa" loading="lazy">
+      <img src="img/m-teclado.webp" alt="planner no celular" loading="lazy">
+      <img src="img/m-caderno.webp" alt="caderno fechado" loading="lazy">
+      <img src="img/m-aberto-cama.webp" alt="planner impresso na cama" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap rv man">
+    <img src="img/softlife-laco-rose.svg" alt="">
+    <p>a gente acredita que organizar a vida não precisa ser pesado. <em>não é sobre fazer mais. é sobre fazer com leveza.</em> por isso cada página foi desenhada para ser bonita de abrir e simples de usar.</p>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap rv">
+    <div class="hd"><span class="kick">simples assim</span><h2>como <span class="sc">funciona</span></h2><p>em 5 minutos você já está planejando.</p></div>
+    <div class="steps">
+      <div>você finaliza a compra e recebe o acesso no seu e-mail na hora</div>
+      <div>baixa o PDF do estilo que mais combina com você</div>
+      <div>abre no app de anotações do tablet e começa a usar</div>
+    </div>
+    <p class="apps">GoodNotes · Notability · Noteshelf · Samsung Notes · Xodo · Adobe Acrobat</p>
+  </div>
+</section>
+
+<section id="duvidas" style="padding-top:20px">
+  <div class="wrap rv faq">
+    <div class="hd"><span class="kick">dúvidas</span><h2>perguntas <span class="sc">frequentes</span></h2></div>
+    <details><summary>preciso de um tablet?</summary><p>os planners foram feitos para tablet com caneta (iPad ou Android). dá para abrir no celular e no computador para consultar, mas a experiência completa é no tablet. se preferir papel, use a versão para imprimir.</p></details>
+    <details><summary>como recebo?</summary><p>assim que o pagamento é aprovado, o acesso chega no seu e-mail. no pix isso leva poucos minutos.</p></details>
+    <details><summary>qual app eu uso?</summary><p>qualquer app que abre PDF e deixa escrever por cima: GoodNotes, Notability, Noteshelf, Samsung Notes, Xodo ou Adobe Acrobat. os hiperlinks funcionam em todos eles.</p></details>
+    <details><summary>como deixo um atalho na tela inicial?</summary><ol><li>no iPad, abra o planner no GoodNotes e marque como favorito para abrir com um toque.</li><li>no Android, segure o arquivo no Xodo ou no Samsung Notes e toque em "adicionar à tela inicial".</li><li>o guia que vem junto mostra o passo a passo com imagens.</li></ol></details>
+    <details><summary>as somas das finanças funcionam em qualquer app?</summary><p>os totais automáticos funcionam no Adobe Acrobat Reader (grátis). nos outros apps você escreve à mão, como num planner de papel.</p></details>
+    <details><summary>posso imprimir?</summary><p>pode. a versão para imprimir vem junto e você imprime só as páginas que quiser.</p></details>
+    <details><summary>e se eu não gostar?</summary><p>você tem 7 dias de garantia. é só pedir o reembolso e devolvemos 100% do valor.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap rv">
+    <div class="nos">
+      <h3>sentiu que <span class="sc">faltou algo?</span></h3>
+      <p>conta pra gente. os planners são feitos ouvindo quem usa, e a sua ideia pode entrar na próxima atualização, que você recebe sem pagar nada a mais.</p>
+      <a href="https://wa.me/5588997910423?text=Oi!%20Senti%20falta%20de%20algo%20no%20Soft%20Life%3A%20" target="_blank" rel="noopener" data-t="faltou algo whatsapp">nos conta pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/softlife-horizontal-rose.svg" alt="Soft Life">
+  <p>não é sobre fazer mais. é sobre fazer com leveza.</p>
+  <p class="pay">pix · cartão em até 12x · compra segura pela Cakto</p>
+  <p style="margin-top:8px">produtos digitais. imagens ilustrativas.</p>
+</footer>
+
+<div class="fix" id="fix"><a class="btn" href="https://pay.cakto.com.br/x4n7287_1408248" data-ck data-t="cta fixo">planner 2027 por R$ 47</a></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+  <div class="bk" data-close></div>
+  <div class="pn">
+    <div class="grab"></div><button class="x" data-close aria-label="fechar">×</button>
+    <div class="gal" data-gal><span class="badge" id="sh-b"></span><div class="sl" id="sh-g"></div><div class="dots"></div></div>
+    <span class="kick" id="sh-k" style="margin-top:18px;display:block"></span>
+    <h3 id="sh-t" style="margin-top:6px"></h3>
+    <div class="price" id="sh-p"></div>
+    <div class="parc" id="sh-i"></div>
+    <p class="txt" id="sh-d"></p>
+    <ul class="ul" id="sh-l"></ul>
+    <div class="buy"><a class="btn full" id="sh-c" href="#" data-ck>comprar agora</a></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var P={
+    planner:{n:'Soft Life Planner 2027',k:'o mais completo',b:'lançamento',p:47,de:67,ck:'https://pay.cakto.com.br/x4n7287_1408248',
+      img:['p-planner','pg-capa','pg-indice','pg-janeiro','pg-metas','pg-habitos','pg-financas','pg-dia','m-aberto-mesa'],
+      d:'o planner digital para tablet que organiza o seu ano inteiro: do calendário anual até a página de cada dia, com hiperlinks em tudo para você navegar com um toque.',
+      l:['1.213 páginas datadas de janeiro a dezembro de 2027','6 estilos: romântica, clean girl, wellness, sonhadora, ceo e aconchego','metas com o porquê e os passos, vision board e hábitos em roda','365 páginas diárias + uma página de diário por dia','finanças do mês e do ano que somam sozinhas (Acrobat Reader)','saúde, ciclo, treinos, leituras, filmes, receitas e viagens','planner 2026 de presente e versão para imprimir']},
+    study:{n:'Soft Life Study 2027',k:'para estudar com leveza',b:'novo',p:27.9,ck:'https://pay.cakto.com.br/cmbn7pv_1408249',img:['p-study'],
+      d:'o caderno digital de estudos da coleção: 20 matérias com abas, provas, notas, rotina de estudo e revisão, tudo com hiperlinks e nos 6 estilos.',
+      l:['caderno de 20 matérias com abas clicáveis','calendário de provas, horário de aulas, notas e médias','plano semanal, pomodoro e horas estudadas','flashcards, revisão espaçada, fichamento e redação ENEM','6 estilos, 289 páginas']},
+    profissao:{n:'Study da Profissão',k:'para quem cursa medicina, direito ou psicologia',b:'novo',p:27,ck:'https://pay.cakto.com.br/x8t3xvz_1408250',img:['p-profissao'],
+      d:'o Soft Life Study com páginas feitas para o seu curso: medicina, direito ou psicologia. tudo o que o Study tem, mais as ferramentas que a sua faculdade pede.',
+      l:['edições para medicina, direito e psicologia','direito: lei seca, jurisprudência e casos','calendário de provas, horário de aulas e notas','flashcards, revisão espaçada e caderno de erros','243 páginas com hiperlinks']},
+    creator:{n:'Soft Life Creator',k:'para criadoras de conteúdo',b:'novo',p:27,ck:'https://pay.cakto.com.br/37xb9ft_1408251',img:['p-creator'],
+      d:'o planner para quem cria conteúdo: perfil, pilares, banco de ideias e ganchos, roteiros, dia de gravação, métricas, publis e preços, tudo em um lugar bonito.',
+      l:['calendário e semana de posts de cada mês','banco de ideias, ganchos e roteiros de Reels e stories','dia de gravação, tendências e áudios','métricas, parcerias, mídia kit e meus preços','6 estilos, 81 páginas']}
+  };
+  var SOON=[{n:'Stickers & Charms',d:'figurinhas digitais para decorar o seu planner',img:'m-caderno'}];
+  function brl(v){return 'R$ '+v.toFixed(2).replace('.',',').replace(',00','')}
+  function parc(v){return 'ou 12x de '+brl(v*1.0/12*1.16).replace('R$ ','R$ ')+' no cartão'}
+  // grade
+  var g=document.getElementById('grid'),h='';
+  for(var k in P){var x=P[k];h+='<button class="card" data-p="'+k+'" data-t="card '+k+'"><div class="im"><span class="badge'+(k=='planner'?' g':'')+'">'+x.b+'</span><img src="img/'+x.img[0]+'.webp" alt="'+x.n+'" loading="lazy"></div><div class="bd"><h4>'+x.n+'</h4><div class="d">'+x.k+'</div><div class="p"><b>'+brl(x.p)+'</b>'+(x.de?'<s>'+brl(x.de)+'</s>':'')+'</div><div class="add">ver produto</div></div></button>'}
+  SOON.forEach(function(x){h+='<div class="card soon"><div class="im"><span class="badge">em breve</span><img src="img/'+x.img+'.webp" alt="" loading="lazy"></div><div class="bd"><h4>'+x.n+'</h4><div class="d">'+x.d+'</div><div class="add">em breve</div></div></div>'});
+  g.innerHTML=h;
+
+  // galerias com pontinhos
+  function gal(el){var sl=el.querySelector('.sl'),dt=el.querySelector('.dots'),n=sl.children.length;dt.innerHTML=n>1?new Array(n+1).join('<i></i>'):'';var ds=dt.children;if(ds[0])ds[0].className='on';
+    sl.onscroll=function(){var i=Math.round(sl.scrollLeft/sl.clientWidth);for(var j=0;j<ds.length;j++)ds[j].className=j==i?'on':''}}
+  document.querySelectorAll('[data-gal]').forEach(gal);
+
+  // página do produto
+  var sh=document.getElementById('sheet');
+  function open(k){var x=P[k];if(!x)return;
+    document.getElementById('sh-t').textContent=x.n;document.getElementById('sh-k').textContent=x.k;document.getElementById('sh-b').textContent=x.b;
+    document.getElementById('sh-p').innerHTML='<b>'+brl(x.p)+'</b>'+(x.de?'<s>'+brl(x.de)+'</s><em>preço de lançamento</em>':'');
+    document.getElementById('sh-i').textContent='pix ou cartão · acesso imediato no e-mail';
+    document.getElementById('sh-d').textContent=x.d;
+    document.getElementById('sh-l').innerHTML=x.l.map(function(s){return '<li>'+s+'</li>'}).join('');
+    document.getElementById('sh-g').innerHTML=x.img.map(function(s){return '<img src="img/'+s+'.webp" alt="">'}).join('');
+    var c=document.getElementById('sh-c');c.href=x.ck;c.setAttribute('data-t','produto comprar '+k);c.textContent='comprar · '+brl(x.p);if(window.SL)SL.wire(sh);
+    gal(sh.querySelector('[data-gal]'));sh.querySelector('.sl').scrollLeft=0;
+    sh.classList.add('on');requestAnimationFrame(function(){sh.classList.add('in')});document.body.style.overflow='hidden';
+    if(window.SL)SL.fb('track','ViewContent',{value:x.p,currency:'BRL',content_ids:[k],content_type:'product',content_name:x.n});
+  }
+  function close(){sh.classList.remove('in');document.body.style.overflow='';setTimeout(function(){sh.classList.remove('on')},350)}
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-p]');if(t&&P[t.getAttribute('data-p')]&&!t.closest('#dtabs')){e.preventDefault();open(t.getAttribute('data-p'))}if(e.target.closest('[data-close]'))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+
+  // avisos girando
+  var an=document.querySelectorAll('.ann div'),ai=0;setInterval(function(){an[ai].classList.remove('on');ai=(ai+1)%an.length;an[ai].classList.add('on')},3500);
+
+  // contagem do preço de lançamento: 10/12/2026 23:59 (Brasília)
+  var END=new Date('2026-12-10T23:59:59-03:00').getTime();
+  function p2(n){return n<10?'0'+n:n}
+  function tick(){var s=Math.max(0,Math.floor((END-Date.now())/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;document.getElementById('cd').textContent=(d?d+'d ':'')+p2(h)+':'+p2(m)+':'+p2(x)}
+  tick();setInterval(tick,1000);
+
+  // demo
+  var C={capa:'a capa do estilo que você escolher, com o seu ano.',indice:'o índice leva você a qualquer parte do planner com um toque.',janeiro:'cada mês tem o calendário e os atalhos para as semanas e os dias.',metas:'metas do mês por área da vida, com intenção e próximos passos.',habitos:'hábitos em roda: pinte um raio por dia e veja o mês tomar forma.',financas:'digite os valores e os totais do mês se somam sozinhos.',semana:'a semana inteira de uma vez, com os dias clicáveis.',dia:'agenda, 3 prioridades, tarefas, água, humor e refeições.',diario:'uma página de diário para cada dia do ano.',reflexao:'no fim do mês, um espaço para olhar o que funcionou.'};
+  var img=document.getElementById('dimg'),cap=document.getElementById('dcap');
+  document.getElementById('dtabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+    img.style.opacity=0;setTimeout(function(){img.onload=function(){img.style.opacity=1};img.src='img/pg-'+b.dataset.p+'.webp'},160);
+    cap.textContent=C[b.dataset.p];if(window.SL)SL.fb('trackCustom','Demo',{pagina:b.dataset.p})});
+  setTimeout(function(){Object.keys(C).forEach(function(k){new Image().src='img/pg-'+k+'.webp'})},2500);
+
+  // aparecer ao rolar + cta fixo
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var fix=document.getElementById('fix'),pl=document.getElementById('planner');
+  function f(){var r=pl.getBoundingClientRect();fix.classList.toggle('on',r.bottom<0&&!sh.classList.contains('on'))}
+  addEventListener('scroll',f,{passive:true});f();
+  if(window.SL)SL.watchOffer(pl);
+})();
+</script>
+</body>
+</html>
