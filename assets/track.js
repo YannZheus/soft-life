@@ -2,14 +2,15 @@
    Compra, InitiateCheckout e upsell sao enviados pela Cakto (pixel + API de conversoes), sem duplicar aqui. */
 (function(w,d){
   var C=w.SL={
-    PIXEL:'2525646797970641',                                // conjunto de dados "Soft Life Planner"
+    PIXEL:'2525646797970641',                                // conjunto de dados "Soft Life Planner" (BM Carta da Vida, campanhas antigas)
+    PIXEL2:'1882829886057622',                               // conjunto de dados "Soft Life Planner (BM Soft Life)" (campanhas novas)
     CK:'https://pay.cakto.com.br/ts568zz_1409559',          // checkout do Soft Life Essential (13,70)
     PRICE:13.70, CUR:'BRL', ID:'soft-life-essential-2027',
     LEAD_URL:'',
     WA:'5588997910423'
   };
   // Pixel
-  if(/^\d+$/.test(C.PIXEL)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(w,d,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',C.PIXEL);fbq('track','PageView');}
+  if(/^\d+$/.test(C.PIXEL)){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(w,d,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',C.PIXEL);if(/^\d+$/.test(C.PIXEL2))fbq('init',C.PIXEL2);fbq('track','PageView');}
   C.fb=function(){try{if(w.fbq)fbq.apply(null,arguments)}catch(e){}};
   // UTMify (guarda as UTMs e repassa aos links)
   var u=d.createElement('script');u.src='https://cdn.utmify.com.br/scripts/utms/latest.js';u.async=true;u.defer=true;u.setAttribute('data-utmify-prevent-subids','');(d.head||d.documentElement).appendChild(u);
