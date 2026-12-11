@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Monte o seu planner 2027 do seu jeito · Soft Life</title>
+<meta name="description" content="Responda 7 perguntinhas e receba a edição do Soft Life Planner 2027 feita para a sua fase: Foco nos Estudos, Glow em Dia ou Vida Leve.">
+<meta property="og:title" content="Monte o seu planner 2027 do seu jeito">
+<meta property="og:description" content="7 perguntinhas, 1 minuto, um planner com a sua cara.">
+<meta property="og:image" content="https://yannzheus.github.io/soft-life/img/m-mesa.webp">
+<meta name="theme-color" content="#fbf5f3">
+<link rel="icon" href="../img/softlife-laco-rose.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="../assets/track.js?v=monte1"></script>
+<style>
+:root{--bg:#fbf5f3;--rose:#f3e1dd;--rose2:#e8c9c3;--ink:#3f2529;--ink2:#664449;--acc:#9b4f60;--gold:#86622f;--card:#fffaf8;--line:#efdfdb;--ok:#0b6856}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.15}
+.sc{font-family:"Playfair Display",serif;font-style:italic;color:var(--acc)}
+.kick{display:block;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.ann{background:var(--ink);color:#fff;font-size:12.5px;text-align:center;padding:8px 10px;letter-spacing:.03em}.ann b{color:#f5d6a6;font-weight:500}
+header{display:flex;justify-content:center;padding:14px 0 6px}header img{height:34px}
+.btn{display:block;width:100%;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:16px 20px;font-weight:600;font-size:16.5px;text-decoration:none;box-shadow:0 10px 24px #3f252933;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn.alt{background:#fff;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none}
+.btn small{display:block;font-weight:400;font-size:12px;opacity:.85}
+.mini{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:12.5px;color:var(--ink2);margin-top:12px}
+/* hero */
+.hero{padding:10px 0 26px;text-align:center}
+.hero h1{font-size:33px;margin:10px 0 10px}
+.hero p.lead{color:var(--ink2);font-size:16px;margin-bottom:18px}
+.hero .ph{position:relative;margin:0 -6px 20px}
+.hero .ph img{border-radius:22px;box-shadow:0 24px 50px #3f252926}
+.hero .tag{position:absolute;left:12px;bottom:12px;background:#fffffff0;border-radius:14px;padding:8px 12px;font-size:12.5px;text-align:left;box-shadow:0 6px 16px #0002}
+.hero .tag b{display:block;font-family:"Playfair Display";font-size:15px;font-weight:600}
+section{padding:34px 0}
+.hd{text-align:center;margin-bottom:18px}.hd h2{font-size:26px;margin-top:6px}.hd p{color:var(--ink2);margin-top:6px;font-size:15px}
+/* edições */
+.eds{display:grid;gap:12px}
+.ed{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px}
+.ed img{width:84px;height:84px;object-fit:cover;border-radius:12px;flex:none}
+.ed b{font-family:"Playfair Display";font-size:19px;font-weight:600;display:block}
+.ed span{font-size:13.5px;color:var(--ink2);line-height:1.45;display:block}
+/* como funciona */
+.steps{display:grid;gap:10px;counter-reset:s}
+.step{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px;border:1px solid var(--line)}
+.step i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--rose);color:var(--acc);font-style:normal;font-weight:600;display:flex;align-items:center;justify-content:center}
+.step p{font-size:14.5px}.step p b{display:block;font-size:15.5px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.grid3 img{border-radius:12px;border:1px solid var(--line);aspect-ratio:3/4;object-fit:cover;width:100%;background:#fff}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.feat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13.5px;color:var(--ink2)}
+.feat b{display:block;color:var(--ink);font-size:15px;font-family:"Playfair Display";font-weight:600}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:8px}
+summary{font-weight:500;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;color:var(--acc)}
+details[open] summary:after{content:"–"}details p{font-size:14.5px;color:var(--ink2);margin-top:8px}
+footer{text-align:center;font-size:13px;color:var(--ink2);padding:30px 0 50px}
+/* quiz */
+#quiz{position:fixed;inset:0;background:var(--bg);z-index:100;display:none;flex-direction:column;overflow-y:auto}
+#quiz.on{display:flex}
+.qtop{display:flex;align-items:center;gap:12px;padding:14px 18px 6px;max-width:560px;width:100%;margin:0 auto}
+.qtop button{font-size:22px;width:30px;color:var(--ink2)}
+.bar{flex:1;height:6px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.qn{font-size:12px;color:var(--ink2);width:34px;text-align:right}
+.q{max-width:560px;width:100%;margin:0 auto;padding:14px 18px 40px}
+.q h2{font-size:25px;margin:8px 0 6px}.q .sub{color:var(--ink2);font-size:14.5px;margin-bottom:16px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;font-size:15.5px;transition:all .15s}
+.opt em{font-style:normal;font-size:22px;flex:none}
+.opt:hover,.opt.sel{border-color:var(--acc);background:#fdf1ef}
+.opts.st{grid-template-columns:1fr 1fr}
+.opt.sty{flex-direction:column;padding:8px;gap:6px;font-size:14px}.opt.sty img{border-radius:10px;width:100%;aspect-ratio:3/4;object-fit:cover}
+.q input{width:100%;font:inherit;font-size:18px;padding:15px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;margin-bottom:14px;color:var(--ink)}
+.q input:focus{outline:none;border-color:var(--acc)}
+.loading{text-align:center;padding-top:80px}.loading .dots{font-size:32px;color:var(--acc);letter-spacing:6px;animation:p 1s infinite}
+@keyframes p{50%{opacity:.3}}
+/* resultado */
+#res{display:none}
+#res.on{display:block}
+.rhead{text-align:center;padding:16px 0 10px}
+.rhead h1{font-size:30px;margin:8px 0 4px}
+.rhead p{color:var(--ink2);font-size:15px}
+.cover{position:relative;width:250px;margin:18px auto 6px}
+.cover img{border-radius:6px 14px 14px 6px;box-shadow:0 26px 50px #3f252940}
+.cover .nm{position:absolute;left:0;right:0;top:63%;text-align:center;font-family:"Playfair Display";font-style:italic;font-size:22px;color:#86622f;padding:0 26px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cover small{display:block;text-align:center;font-size:11.5px;color:var(--ink2);margin-top:8px}
+.why{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--ink2);margin:14px 0}
+.why b{color:var(--ink)}
+.inc{display:grid;gap:8px;margin:10px 0}
+.inc div{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}.inc div:before{content:"♡";color:var(--acc);flex:none}
+.inc div b{font-weight:600}
+.price{text-align:center;background:var(--card);border:1.5px solid var(--rose2);border-radius:20px;padding:18px 16px;margin:16px 0}
+.price small{display:block;font-size:12.5px;color:var(--ink2);letter-spacing:.04em}
+.price s{color:var(--ink2);font-size:15px}
+.price .v{font-family:"Playfair Display";font-size:46px;font-weight:600;line-height:1.1;color:var(--ink)}
+.price .v sup{font-size:18px;vertical-align:22px;margin-right:3px}
+.price em{display:block;font-style:normal;font-size:13px;color:var(--ok);margin-top:2px}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;font-size:12.5px;color:var(--ink2);margin:12px 0 4px}
+.other{margin-top:22px;display:grid;gap:10px}
+.oc{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;text-decoration:none}
+.oc b{display:block;font-size:15px}.oc span{font-size:12.5px;color:var(--ink2);display:block;line-height:1.4}
+.oc i{font-style:normal;font-family:"Playfair Display";font-weight:600;font-size:19px;white-space:nowrap}
+.redo{display:block;text-align:center;margin:18px 0 0;font-size:13.5px;color:var(--ink2);text-decoration:underline}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fbf5f3f2;backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 18px calc(10px + env(safe-area-inset-bottom));display:none}
+.sticky.on{display:block}.sticky .btn{max-width:520px;margin:0 auto;padding:13px}
+</style>
+</head>
+<body>
+<div class="ann">planner 2027 para tablet · <b>chega no seu e-mail em 1 minuto</b></div>
+<header><img src="../img/softlife-horizontal-rose.svg" alt="Soft Life"></header>
+
+<main id="home">
+  <div class="wrap hero">
+    <span class="kick">do seu jeito</span>
+    <h1>Monte o seu planner 2027 <span class="sc">com a sua cara</span></h1>
+    <p class="lead">Responda 7 perguntinhas e receba a edição feita para a fase que você está vivendo. Leva 1 minuto.</p>
+    <div class="ph"><img src="../img/m-tablet-cama.webp" alt="Soft Life Planner aberto num tablet"><div class="tag"><b>+1.400 páginas</b>com links em tudo · 6 estilos</div></div>
+    <button class="btn" data-go="quiz" data-t="comecar-hero">montar o meu planner<small>grátis para montar · 1 minuto</small></button>
+    <div class="mini"><span>✓ funciona no iPad e no Android</span><span>✓ GoodNotes, Samsung Notes e outros</span><span>✓ garantia de 7 dias</span></div>
+  </div>
+
+  <section style="background:#fff">
+    <div class="wrap">
+      <div class="hd"><span class="kick">3 edições</span><h2>Uma para cada <span class="sc">fase da vida</span></h2><p>O quiz indica a sua. Todas trazem o planner completo do ano.</p></div>
+      <div class="eds">
+        <div class="ed"><img src="../img/m2-st-indice.webp" alt=""><div><b>Foco nos Estudos</b><span>caderno de 20 matérias, provas, flashcards, hábitos e mente leve</span></div></div>
+        <div class="ed"><img src="../img/m2-bz-glow.webp" alt=""><div><b>Glow em Dia</b><span>glow up, rotina de beleza, treino e hábitos, mês a mês</span></div></div>
+        <div class="ed"><img src="../img/pg-orcamento.webp" alt=""><div><b>Vida Leve</b><span>dinheiro que soma sozinho, casa, autocuidado, viagens e receitas</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="hd"><span class="kick">como funciona</span><h2>Simples assim</h2></div>
+      <div class="steps">
+        <div class="step"><i>1</i><p><b>Responda o quiz</b>Sua fase, seu objetivo para 2027, sua rotina e o estilo que você ama.</p></div>
+        <div class="step"><i>2</i><p><b>Veja a sua edição</b>Mostramos o que vem nela e uma prévia da capa com o seu nome.</p></div>
+        <div class="step"><i>3</i><p><b>Receba no e-mail</b>Abra no app de notas do tablet e comece hoje mesmo.</p></div>
+      </div>
+      <div style="margin-top:22px"><button class="btn" data-go="quiz" data-t="comecar-meio">começar o quiz</button></div>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="wrap">
+      <div class="hd"><span class="kick">por dentro</span><h2>Feito para <span class="sc">usar de verdade</span></h2></div>
+      <div class="grid3"><img src="../img/m2-d0310.webp" alt="página do dia" loading="lazy"><img src="../img/m2-m03.webp" alt="mês" loading="lazy"><img src="../img/m2-metas.webp" alt="metas" loading="lazy"></div>
+      <div class="feat" style="margin-top:12px">
+        <div><b>Agenda que conversa</b>toque no horário e o compromisso vai para o Google Agenda</div>
+        <div><b>Tudo com link</b>abas, índice e meses: dois toques e você chega</div>
+        <div><b>6 estilos</b>Romântica, Wellness, Clean Girl, Sonhadora, CEO e Aconchego</div>
+        <div><b>Figurinhas</b>folhas de figurinhas para colar onde quiser</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="hd"><h2>Dúvidas</h2></div>
+      <details><summary>Preciso de um tablet?</summary><p>Ele foi feito para tablet com caneta (iPad ou Android). Abre no celular e no computador para consultar, mas a experiência completa é no tablet.</p></details>
+      <details><summary>Funciona no meu app?</summary><p>Funciona em qualquer app que abre PDF e deixa escrever por cima: GoodNotes, Notability, Noteshelf, Samsung Notes, Xodo ou Adobe Acrobat. Os links funcionam em todos.</p></details>
+      <details><summary>Como recebo?</summary><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. No Pix leva poucos minutos.</p></details>
+      <details><summary>O nome vem na capa?</summary><p>A capa tem um espaço para você escrever o seu nome no app, do jeitinho que aparece na prévia.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir no WhatsApp e devolvemos 100% do valor.</p></details>
+      <div style="margin-top:18px"><button class="btn" data-go="quiz" data-t="comecar-fim">montar o meu planner</button></div>
+    </div>
+  </section>
+</main>
+
+<div id="quiz" role="dialog" aria-label="Quiz Soft Life">
+  <div class="qtop"><button id="qback" aria-label="voltar">‹</button><div class="bar"><i id="qbar"></i></div><span class="qn" id="qn">1/7</span></div>
+  <div class="q" id="qbox"></div>
+</div>
+
+<main id="res">
+  <div class="wrap">
+    <div class="rhead"><span class="kick">a sua edição</span><h1 id="rTitle"></h1><p id="rSub"></p></div>
+    <div class="cover"><img id="rCover" src="" alt="capa"><div class="nm" id="rName"></div><small>prévia da capa · estilo <span id="rStyle"></span></small></div>
+    <div class="why" id="rWhy"></div>
+    <h3 style="font-size:20px;margin:18px 0 4px">O que vem na sua edição</h3>
+    <div class="inc" id="rInc"></div>
+    <div class="grid3" id="rImgs" style="margin-top:12px"></div>
+    <div class="price"><small>edição completa · pagamento único</small><s id="rFrom"></s><div class="v"><sup>R$</sup><span id="rPrice"></span></div><em>no Pix ou em até 12x no cartão</em></div>
+    <a class="btn" id="rCk" href="#" data-t="ck-edicao">quero a minha edição</a>
+    <div class="trust"><span>✓ acesso na hora, no e-mail</span><span>✓ garantia de 7 dias</span><span>✓ compra segura pela Cakto</span></div>
+    <h3 style="font-size:18px;margin:26px 0 2px;text-align:center">Prefere outro tamanho?</h3>
+    <div class="other">
+      <a class="oc" id="rFull" href="https://pay.cakto.com.br/y66nojh_1409569" data-t="ck-tudo-junto"><div><b>Tudo Junto</b><span>planner + os 10 módulos das 3 edições</span></div><i>67,90</i></a>
+      <a class="oc" id="rBase" href="https://pay.cakto.com.br/ts568zz_1409559" data-t="ck-pra-comecar"><div><b>Pra Começar</b><span>só o planner e a agenda do ano, sem módulos</span></div><i>13,70</i></a>
+    </div>
+    <a href="#" class="redo" id="redo">refazer o quiz</a>
+    <section style="padding-top:26px">
+      <details><summary>Funciona no meu tablet?</summary><p>Sim: iPad e Android, nos apps GoodNotes, Noteful, Notability, Samsung Notes, StarNote e Xodo.</p></details>
+      <details><summary>Vem nos 6 estilos?</summary><p>Vem. O quiz sugere um estilo, mas você recebe a sua edição nos 6 e pode trocar quando quiser.</p></details>
+      <details><summary>Como recebo?</summary><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. No Pix leva poucos minutos.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir no WhatsApp e devolvemos 100% do valor.</p></details>
+    </section>
+  </div>
+</main>
+<div class="sticky" id="sticky"><a class="btn" id="sCk" href="#" data-t="ck-edicao-fixo">quero a minha edição · <span id="sPrice"></span></a></div>
+<footer>dúvidas? <a href="https://wa.me/5588997910423">fale com a gente no WhatsApp</a><br>Soft Life · compra segura pela Cakto</footer>
+
+<script>
+(function(){
+var ST={rose:'Romântica',salvia:'Wellness',creme:'Clean Girl',lavanda:'Sonhadora',noite:'CEO',terracota:'Aconchego'};
+var ED={
+ estudos:{t:'Foco nos Estudos',ck:'https://pay.cakto.com.br/3d5kz75_1449095',p:'37,90',v:37.90,from:'62,50',id:'sl-ed-estudos',
+  sub:'para estudar com constância sem largar o resto da vida',
+  inc:[['Planner completo do ano','metas, mês a mês, semanas e os 365 dias com agenda por horário'],['Caderno de 20 matérias','calendário de provas, horário de aulas, plano semanal e flashcards'],['Hábitos e trackers','água, sono e foco, mês a mês'],['Mente leve','humor do ano, check-in do mês e páginas para dias de ansiedade'],['Projetos e metas','projetos, viagens e receitas'],['Figurinhas','folhas para colar onde quiser']],
+  img:['m2-st-indice','m2-st-flashcards','m2-st-horario']},
+ glow:{t:'Glow em Dia',ck:'https://pay.cakto.com.br/438agpa_1449096',p:'37,90',v:37.90,from:'62,50',id:'sl-ed-glow',
+  sub:'para cuidar de você um pouquinho todo dia',
+  inc:[['Planner completo do ano','metas, mês a mês, semanas e os 365 dias com agenda por horário'],['Meu glow up','8 áreas, antes e depois, mês a mês e afirmações'],['Rotina de beleza','skincare, cabelo, unhas, produtos e makes'],['Fitness','treinos, desafio de 30 dias, medidas e cardápio'],['Hábitos e trackers','água, sono e foco, mês a mês'],['Figurinhas','folhas para colar onde quiser']],
+  img:['m2-bz-glow','m2-beleza','m2-fit-desafio']},
+ vida:{t:'Vida Leve',ck:'https://pay.cakto.com.br/32u8cyz_1449097',p:'37,90',v:37.90,from:'62,50',id:'sl-ed-vidaleve',
+  sub:'para a vida adulta caber na sua semana',
+  inc:[['Planner completo do ano','metas, mês a mês, semanas e os 365 dias com agenda por horário'],['Dinheiro em ordem','orçamento, contas, cofrinho e reserva que somam sozinhos'],['Hábitos e trackers','água, sono e foco, mês a mês'],['Autocuidado','rotina, spa em casa, saúde e ciclo do mês'],['Projetos, viagens e receitas','fichas de viagem com mala e roteiro, receitas'],['Figurinhas','folhas para colar onde quiser']],
+  img:['pg-orcamento','pg-cofrinho','m2-spa']}
+};
+var Q=[
+ {k:'fase',t:'Em que fase você está?',s:'Escolha a que mais parece com você hoje.',o:[['🎓','Estudando (faculdade, cursinho ou concurso)',{estudos:3}],['💼','Trabalhando e estudando ao mesmo tempo',{estudos:2,vida:1}],['🏡','Vida adulta a mil: trabalho, casa e contas',{vida:3}],['🌱','Num recomeço, focando em mim',{glow:3}]]},
+ {k:'obj',t:'O que você mais quer em 2027?',s:'Só uma. A que faria você comemorar em dezembro.',o:[['📚','Passar na prova ou fechar o semestre bem',{estudos:3}],['✨','Me sentir mais bonita e confiante',{glow:3}],['💸','Organizar o dinheiro e a casa',{vida:3}],['🧘','Ter mais calma e cuidar da cabeça',{glow:1,estudos:1,vida:1}]]},
+ {k:'rotina',t:'Como está a sua rotina?',o:[['🌀','Uma bagunça: tudo ao mesmo tempo',{vida:1,estudos:1}],['⏰','Corrida, mas eu dou conta',{vida:1}],['🌤','Tranquila, quero aproveitar melhor',{glow:1}],['📖','Cheia de aulas, provas e prazos',{estudos:2}]]},
+ {k:'peso',t:'O que mais pesa no seu dia?',o:[['😵‍💫','Esquecer compromissos e prazos',{estudos:1,vida:1}],['💳','Chegar no fim do mês sem saber para onde foi o dinheiro',{vida:3}],['🪞','Não ter tempo para mim',{glow:2}],['📉','Começar as coisas e não manter',{glow:1,estudos:1}]]},
+ {k:'estilo',t:'Qual estilo é mais você?',s:'Você recebe os 6, mas o quiz começa pelo seu.',sty:1},
+ {k:'usa',t:'Já usou planner digital?',o:[['🙋‍♀️','Já uso e quero um melhor',{}],['👀','Nunca usei, quero começar',{}],['📒','Só usei de papel',{}]]},
+ {k:'nome',t:'Como vai o seu nome na capa?',s:'É só para a prévia. Você escreve na capa pelo app.',nome:1}
+];
+var A={},i=0,box=document.getElementById('qbox'),quiz=document.getElementById('quiz');
+function fb(){try{SL.fb.apply(null,arguments)}catch(e){}}
+function open(){A={};i=0;quiz.classList.add('on');document.body.style.overflow='hidden';fb('trackCustom','QuizInicio',{});render()}
+function render(){
+ var q=Q[i];document.getElementById('qbar').style.width=(i/Q.length*100)+'%';document.getElementById('qn').textContent=(i+1)+'/'+Q.length;
+ var h='<span class="kick">pergunta '+(i+1)+'</span><h2>'+q.t+'</h2>'+(q.s?'<p class="sub">'+q.s+'</p>':'');
+ if(q.sty){h+='<div class="opts st">'+Object.keys(ST).map(function(k){return '<button class="opt sty" data-v="'+k+'"><img src="../img/st-'+k+'-capa.webp" alt="">'+ST[k]+'</button>'}).join('')+'</div>'}
+ else if(q.nome){h+='<input id="nm" maxlength="22" placeholder="seu nome ou apelido" autocomplete="given-name"><button class="btn" id="nmok">ver a minha edição</button><a href="#" id="nmskip" class="redo">pular</a>'}
+ else{h+='<div class="opts">'+q.o.map(function(o,j){return '<button class="opt" data-j="'+j+'"><em>'+o[0]+'</em>'+o[1]+'</button>'}).join('')+'</div>'}
+ box.innerHTML=h;quiz.scrollTop=0;
+ box.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){b.classList.add('sel');A[q.k]=q.sty?b.dataset.v:+b.dataset.j;fb('trackCustom','QuizPasso',{passo:i+1,pergunta:q.k});setTimeout(next,180)}});
+ var ok=document.getElementById('nmok');if(ok){var inp=document.getElementById('nm');setTimeout(function(){inp.focus()},250);inp.onkeydown=function(e){if(e.key==='Enter')ok.click()};ok.onclick=function(){A.nome=inp.value.trim();next()};document.getElementById('nmskip').onclick=function(e){e.preventDefault();A.nome='';next()}}
+}
+function next(){if(i<Q.length-1){i++;render()}else finish()}
+document.getElementById('qback').onclick=function(){if(i>0){i--;render()}else{quiz.classList.remove('on');document.body.style.overflow=''}};
+function pick(){var s={estudos:0,glow:0,vida:0};Q.forEach(function(q){if(q.o&&A[q.k]!=null){var w=q.o[A[q.k]][2];for(var k in w)s[k]+=w[k]}});
+ var best='glow';['estudos','vida','glow'].forEach(function(k){if(s[k]>s[best])best=k});return best}
+function finish(){
+ document.getElementById('qbar').style.width='100%';
+ box.innerHTML='<div class="loading"><div class="dots">♡ ♡ ♡</div><p style="margin-top:14px;color:var(--ink2)">montando o seu planner...</p></div>';
+ var e=pick(),st=A.estilo||'rose';try{localStorage.setItem('sl_quiz',JSON.stringify({e:e,st:st,nome:A.nome||'',t:Date.now()}))}catch(x){}
+ fb('trackCustom','QuizConcluido',{edicao:e,estilo:st});
+ setTimeout(function(){show(e,st,A.nome||'');quiz.classList.remove('on');document.body.style.overflow=''},1400);
+}
+function show(e,st,nome){
+ var d=ED[e];document.getElementById('home').style.display='none';var r=document.getElementById('res');r.classList.add('on');
+ document.getElementById('rTitle').textContent=d.t;document.getElementById('rSub').textContent=d.sub;
+ document.getElementById('rCover').src='../img/st-'+st+'-capa.webp';document.getElementById('rName').textContent=nome;document.getElementById('rStyle').textContent=ST[st];
+ var mot={estudos:'Você está numa fase de estudo e prazo. Esta edição junta o planner do ano com o caderno das matérias, para tudo ficar num lugar só.',glow:'Você quer cuidar mais de você em 2027. Esta edição transforma o glow up em pequenos passos de cada mês, junto da sua agenda.',vida:'A sua rotina tem trabalho, casa e contas. Esta edição deixa o dinheiro e a semana organizados sem complicar.'};
+ document.getElementById('rWhy').innerHTML='<b>'+(nome?nome+', por':'Por')+' que esta edição:</b> '+mot[e];
+ document.getElementById('rInc').innerHTML=d.inc.map(function(x){return '<div><span><b>'+x[0]+':</b> '+x[1]+'</span></div>'}).join('');
+ document.getElementById('rImgs').innerHTML=d.img.map(function(x){return '<img src="../img/'+x+'.webp" alt="" loading="lazy">'}).join('');
+ document.getElementById('rPrice').textContent=d.p;document.getElementById('rFrom').textContent='separado daria '+d.from;
+ var ck=SL.withQs?SL.withQs(d.ck):d.ck;document.getElementById('rCk').href=ck;document.getElementById('sCk').href=ck;document.getElementById('sPrice').textContent=d.p;
+ SL.PRICE=d.v;SL.ID=d.id;SL.wire&&SL.wire(r);
+ fb('track','ViewContent',{value:d.v,currency:'BRL',content_ids:[d.id],content_type:'product',content_name:'Soft Life 2027 '+d.t});
+ window.scrollTo(0,0);
+ var stk=document.getElementById('sticky'),btn=document.getElementById('rCk');
+ if('IntersectionObserver' in window){new IntersectionObserver(function(es){stk.classList.toggle('on',!es[0].isIntersecting&&btn.getBoundingClientRect().top<0)}).observe(btn)}
+}
+document.querySelectorAll('[data-go=quiz]').forEach(function(b){b.onclick=open});
+document.getElementById('redo').onclick=function(ev){ev.preventDefault();document.getElementById('res').classList.remove('on');document.getElementById('sticky').classList.remove('on');document.getElementById('home').style.display='';open()};
+// volta de quem já fez o quiz (ex.: saiu do checkout): mostra o resultado de novo
+try{var sv=JSON.parse(localStorage.getItem('sl_quiz')||'null');var ue=new URLSearchParams(location.search).get('ed');
+ if(ue&&ED[ue])show(ue,(sv&&sv.st)||'rose',(sv&&sv.nome)||'');else if(sv&&Date.now()-sv.t<3*864e5&&ED[sv.e])show(sv.e,sv.st,sv.nome)}catch(x){}
+})();
+</script>
+</body>
+</html>
