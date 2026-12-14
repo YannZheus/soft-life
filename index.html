@@ -261,8 +261,9 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   <div class="ov"><div class="wrap">
     <span class="kick" style="color:#fff">nova coleção 2027</span>
     <h1>o seu ano, <span class="sc">com leveza</span></h1>
-    <p>comece pelo Essential e adicione os módulos que combinam com você: financeiro, study, glow up, beleza, fitness, mental health e mais.</p>
-    <a class="btn lt" href="#modulos" data-t="hero ver modulos">montar o meu planner</a>
+    <p>planner 2027 completo para usar no tablet (iPad ou Android), com agenda do ano inteira. <b>Essential por R$ 13,70</b>, pagamento único, chega no seu e-mail na hora.</p>
+    <a class="btn lt" href="https://pay.cakto.com.br/ts568zz_1409559" data-ck data-t="hero comprar essential">quero o meu Essential · R$ 13,70</a>
+    <p style="font-size:13px;margin-top:8px">🎀 garantia de 7 dias · pix ou 12x · <a href="#modulos" style="color:inherit" data-t="hero ver modulos">ver os módulos</a></p>
   </div></div>
 </div>
 
@@ -502,7 +503,7 @@ footer .pay{margin-top:12px;letter-spacing:.08em}
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
   var fix=document.getElementById('fix'),pl=document.getElementById('planner');
-  function f(){var r=pl.getBoundingClientRect();fix.classList.toggle('on',r.bottom<0&&!sh.classList.contains('on'))}
+  function f(){var r=pl.getBoundingClientRect();fix.classList.toggle('on',(r.top>innerHeight||r.bottom<0)&&!sh.classList.contains('on'))}
   addEventListener('scroll',f,{passive:true});f();
   if(window.SL)SL.watchOffer(pl);
 })();
