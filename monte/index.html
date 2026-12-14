@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Monte o seu planner 2027 do seu jeito · Soft Life</title>
-<meta name="description" content="Responda 7 perguntinhas e receba a edição do Soft Life Planner 2027 feita para a sua fase: Foco nos Estudos, Glow em Dia ou Vida Leve.">
+<meta name="description" content="Responda 4 perguntinhas e receba a edição do Soft Life Planner 2027 feita para a sua fase: Foco nos Estudos, Glow em Dia ou Vida Leve.">
 <meta property="og:title" content="Monte o seu planner 2027 do seu jeito">
-<meta property="og:description" content="7 perguntinhas, 1 minuto, um planner com a sua cara.">
+<meta property="og:description" content="4 perguntinhas, 30 segundos, um planner com a sua cara.">
 <meta property="og:image" content="https://yannzheus.github.io/soft-life/img/m-mesa.webp">
 <meta name="theme-color" content="#fbf5f3">
 <link rel="icon" href="../img/softlife-laco-rose.svg">
@@ -84,12 +84,12 @@ footer{text-align:center;font-size:13px;color:var(--ink2);padding:30px 0 50px}
 /* resultado */
 #res{display:none}
 #res.on{display:block}
-.rhead{text-align:center;padding:16px 0 10px}
+.rhead{text-align:center;padding:8px 0 4px}
 .rhead h1{font-size:30px;margin:8px 0 4px}
 .rhead p{color:var(--ink2);font-size:15px}
-.cover{position:relative;width:250px;margin:18px auto 6px}
+.cover{position:relative;width:130px;margin:6px auto 2px}.cover img{width:100%}
 .cover img{border-radius:6px 14px 14px 6px;box-shadow:0 26px 50px #3f252940}
-.cover .nm{position:absolute;left:0;right:0;top:63%;text-align:center;font-family:"Playfair Display";font-style:italic;font-size:22px;color:#86622f;padding:0 26px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cover .nm{position:absolute;left:0;right:0;top:63%;text-align:center;font-family:"Playfair Display";font-style:italic;font-size:14px;color:#86622f;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cover small{display:block;text-align:center;font-size:11.5px;color:var(--ink2);margin-top:8px}
 .why{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--ink2);margin:14px 0}
 .why b{color:var(--ink)}
@@ -120,9 +120,10 @@ footer{text-align:center;font-size:13px;color:var(--ink2);padding:30px 0 50px}
   <div class="wrap hero">
     <span class="kick">do seu jeito</span>
     <h1>Monte o seu planner 2027 <span class="sc">com a sua cara</span></h1>
-    <p class="lead">Responda 7 perguntinhas e receba a edição feita para a fase que você está vivendo. Leva 1 minuto.</p>
+    <p class="lead">Responda 4 perguntinhas e receba a edição feita para a fase que você está vivendo. Leva 30 segundos.</p>
+    <p class="lead" style="margin-top:-6px"><b>Edição completa por R$ 37,90</b>, pagamento único, no Pix ou cartão.</p>
     <div class="ph"><img src="../img/m-tablet-cama.webp" alt="Soft Life Planner aberto num tablet"><div class="tag"><b>+1.400 páginas</b>com links em tudo · 6 estilos</div></div>
-    <button class="btn" data-go="quiz" data-t="comecar-hero">montar o meu planner<small>grátis para montar · 1 minuto</small></button>
+    <button class="btn" data-go="quiz" data-t="comecar-hero">montar o meu planner<small>30 segundos · R$ 37,90 a edição</small></button>
     <div class="mini"><span>✓ funciona no iPad e no Android</span><span>✓ GoodNotes, Samsung Notes e outros</span><span>✓ garantia de 7 dias</span></div>
   </div>
 
@@ -141,7 +142,7 @@ footer{text-align:center;font-size:13px;color:var(--ink2);padding:30px 0 50px}
     <div class="wrap">
       <div class="hd"><span class="kick">como funciona</span><h2>Simples assim</h2></div>
       <div class="steps">
-        <div class="step"><i>1</i><p><b>Responda o quiz</b>Sua fase, seu objetivo para 2027, sua rotina e o estilo que você ama.</p></div>
+        <div class="step"><i>1</i><p><b>Responda o quiz</b>Sua fase, seu objetivo para 2027 e o estilo que você ama.</p></div>
         <div class="step"><i>2</i><p><b>Veja a sua edição</b>Mostramos o que vem nela e uma prévia da capa com o seu nome.</p></div>
         <div class="step"><i>3</i><p><b>Receba no e-mail</b>Abra no app de notas do tablet e comece hoje mesmo.</p></div>
       </div>
@@ -176,7 +177,7 @@ footer{text-align:center;font-size:13px;color:var(--ink2);padding:30px 0 50px}
 </main>
 
 <div id="quiz" role="dialog" aria-label="Quiz Soft Life">
-  <div class="qtop"><button id="qback" aria-label="voltar">‹</button><div class="bar"><i id="qbar"></i></div><span class="qn" id="qn">1/7</span></div>
+  <div class="qtop"><button id="qback" aria-label="voltar">‹</button><div class="bar"><i id="qbar"></i></div><span class="qn" id="qn">1/4</span></div>
   <div class="q" id="qbox"></div>
 </div>
 
@@ -184,13 +185,14 @@ footer{text-align:center;font-size:13px;color:var(--ink2);padding:30px 0 50px}
   <div class="wrap">
     <div class="rhead"><span class="kick">a sua edição</span><h1 id="rTitle"></h1><p id="rSub"></p></div>
     <div class="cover"><img id="rCover" src="" alt="capa"><div class="nm" id="rName"></div><small>prévia da capa · estilo <span id="rStyle"></span></small></div>
+    <div class="price"><small>edição completa · pagamento único</small><s id="rFrom"></s><div class="v"><sup>R$</sup><span id="rPrice"></span></div><em>no Pix ou em até 12x no cartão</em></div>
+    <a class="btn" id="rCk" href="#" data-t="ck-edicao">quero a minha edição</a>
+    <div class="trust"><span>✓ acesso na hora, no e-mail</span><span>✓ garantia de 7 dias</span><span>✓ compra segura pela Cakto</span></div>
     <div class="why" id="rWhy"></div>
     <h3 style="font-size:20px;margin:18px 0 4px">O que vem na sua edição</h3>
     <div class="inc" id="rInc"></div>
     <div class="grid3" id="rImgs" style="margin-top:12px"></div>
-    <div class="price"><small>edição completa · pagamento único</small><s id="rFrom"></s><div class="v"><sup>R$</sup><span id="rPrice"></span></div><em>no Pix ou em até 12x no cartão</em></div>
-    <a class="btn" id="rCk" href="#" data-t="ck-edicao">quero a minha edição</a>
-    <div class="trust"><span>✓ acesso na hora, no e-mail</span><span>✓ garantia de 7 dias</span><span>✓ compra segura pela Cakto</span></div>
+    <a class="btn" id="rCk2" href="#" data-t="ck-edicao-fim">quero a minha edição · R$ <span id="rPrice2"></span></a>
     <h3 style="font-size:18px;margin:26px 0 2px;text-align:center">Prefere outro tamanho?</h3>
     <div class="other">
       <a class="oc" id="rFull" href="https://pay.cakto.com.br/y66nojh_1409569" data-t="ck-tudo-junto"><div><b>Tudo Junto</b><span>planner + os 10 módulos das 3 edições</span></div><i>67,90</i></a>
@@ -228,10 +230,7 @@ var ED={
 var Q=[
  {k:'fase',t:'Em que fase você está?',s:'Escolha a que mais parece com você hoje.',o:[['🎓','Estudando (faculdade, cursinho ou concurso)',{estudos:3}],['💼','Trabalhando e estudando ao mesmo tempo',{estudos:2,vida:1}],['🏡','Vida adulta a mil: trabalho, casa e contas',{vida:3}],['🌱','Num recomeço, focando em mim',{glow:3}]]},
  {k:'obj',t:'O que você mais quer em 2027?',s:'Só uma. A que faria você comemorar em dezembro.',o:[['📚','Passar na prova ou fechar o semestre bem',{estudos:3}],['✨','Me sentir mais bonita e confiante',{glow:3}],['💸','Organizar o dinheiro e a casa',{vida:3}],['🧘','Ter mais calma e cuidar da cabeça',{glow:1,estudos:1,vida:1}]]},
- {k:'rotina',t:'Como está a sua rotina?',o:[['🌀','Uma bagunça: tudo ao mesmo tempo',{vida:1,estudos:1}],['⏰','Corrida, mas eu dou conta',{vida:1}],['🌤','Tranquila, quero aproveitar melhor',{glow:1}],['📖','Cheia de aulas, provas e prazos',{estudos:2}]]},
- {k:'peso',t:'O que mais pesa no seu dia?',o:[['😵‍💫','Esquecer compromissos e prazos',{estudos:1,vida:1}],['💳','Chegar no fim do mês sem saber para onde foi o dinheiro',{vida:3}],['🪞','Não ter tempo para mim',{glow:2}],['📉','Começar as coisas e não manter',{glow:1,estudos:1}]]},
  {k:'estilo',t:'Qual estilo é mais você?',s:'Você recebe os 6, mas o quiz começa pelo seu.',sty:1},
- {k:'usa',t:'Já usou planner digital?',o:[['🙋‍♀️','Já uso e quero um melhor',{}],['👀','Nunca usei, quero começar',{}],['📒','Só usei de papel',{}]]},
  {k:'nome',t:'Como vai o seu nome na capa?',s:'É só para a prévia. Você escreve na capa pelo app.',nome:1}
 ];
 var A={},i=0,box=document.getElementById('qbox'),quiz=document.getElementById('quiz');
@@ -267,12 +266,12 @@ function show(e,st,nome){
  document.getElementById('rInc').innerHTML=d.inc.map(function(x){return '<div><span><b>'+x[0]+':</b> '+x[1]+'</span></div>'}).join('');
  document.getElementById('rImgs').innerHTML=d.img.map(function(x){return '<img src="../img/'+x+'.webp" alt="" loading="lazy">'}).join('');
  document.getElementById('rPrice').textContent=d.p;document.getElementById('rFrom').textContent='separado daria '+d.from;
- var ck=SL.withQs?SL.withQs(d.ck):d.ck;document.getElementById('rCk').href=ck;document.getElementById('sCk').href=ck;document.getElementById('sPrice').textContent=d.p;
+ var ck=SL.withQs?SL.withQs(d.ck):d.ck;document.getElementById('rCk').href=ck;document.getElementById('rCk2').href=ck;document.getElementById('rPrice2').textContent=d.p;document.getElementById('sCk').href=ck;document.getElementById('sPrice').textContent=d.p;
  SL.PRICE=d.v;SL.ID=d.id;SL.wire&&SL.wire(r);
  fb('track','ViewContent',{value:d.v,currency:'BRL',content_ids:[d.id],content_type:'product',content_name:'Soft Life 2027 '+d.t});
  window.scrollTo(0,0);
  var stk=document.getElementById('sticky'),btn=document.getElementById('rCk');
- if('IntersectionObserver' in window){new IntersectionObserver(function(es){stk.classList.toggle('on',!es[0].isIntersecting&&btn.getBoundingClientRect().top<0)}).observe(btn)}
+ stk.classList.add('on');document.body.style.paddingBottom='84px';
 }
 document.querySelectorAll('[data-go=quiz]').forEach(function(b){b.onclick=open});
 document.getElementById('redo').onclick=function(ev){ev.preventDefault();document.getElementById('res').classList.remove('on');document.getElementById('sticky').classList.remove('on');document.getElementById('home').style.display='';open()};
